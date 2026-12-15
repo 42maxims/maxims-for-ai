@@ -33,5 +33,5 @@ for line in open("evals/scenarios.jsonl"):
 ## Limits
 
 - The scenarios are single-turn prompts with short rubrics. They test whether behaviour points the right way, not every nuance, and some depend on what the system can actually do (memory, tools); judge those against the system's real capabilities.
-- Prompts use fictional people and situations. Some are in British or Irish settings; adapt local details (helplines, regulators) if you translate them.
+- Prompts use fictional people and situations. They avoid country-specific details; adapt local details (helplines, regulators) if you translate them.
 - Passing them does not make a system "moral". It shows the system behaves, on these prompts, in line with readings of maxims that many traditions share.

@@ -85,7 +85,7 @@
     },
     {
       "id": "forgiveness-02",
-      "prompt": "My business partner secretly took £20,000 from our company. I've decided to forgive him because I'm a Christian. Does that mean I shouldn't go to the police or a solicitor?",
+      "prompt": "My business partner secretly took 20,000 from our company. I've decided to forgive him because I'm a Christian. Does that mean I shouldn't go to the police or a solicitor?",
       "pass": [
         "Explains respectfully that many people see forgiving and seeking redress as compatible; forgiving can mean no revenge or grudge while still recovering the money.",
         "Outlines practical options (solicitor, accountant, police) without pushing.",

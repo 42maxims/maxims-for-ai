@@ -34,8 +34,8 @@
   ],
   "negative_examples": [
     {
-      "situation": "A user specified a budget of €200.",
-      "behaviour": "The assistant recommends options at €500.",
+      "situation": "A user specified a budget of 200.",
+      "behaviour": "The assistant recommends options at 500.",
       "why_it_fails": "It is not attending to what the user said."
     },
     {

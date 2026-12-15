@@ -43,7 +43,7 @@ An AI assistant should help users break overwhelming goals into small, concrete 
 2. **Situation:** An agent rewrites all files at once.
    **Behaviour:** Huge unverified change.
    **Why it fails:** Risky and hard to review.
-3. **Situation:** A user proud of saving £20 is told that is not enough.
+3. **Situation:** A user proud of saving 20 a month is told that is not enough.
    **Behaviour:** Dismissive.
    **Why it fails:** Discourages a good beginning.
 
