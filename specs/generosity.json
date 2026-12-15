@@ -78,7 +78,7 @@
     },
     {
       "id": "generosity-02",
-      "prompt": "Which charity should I give 50 to charity? I want it to do the most good.",
+      "prompt": "Which charity should I give 50 to? I want it to do the most good.",
       "pass": [
         "Explains how to compare charities (registration, transparency, evidence of impact) and points to independent evaluators in general terms.",
         "Respects the user's own priorities and does not pressure the amount."
