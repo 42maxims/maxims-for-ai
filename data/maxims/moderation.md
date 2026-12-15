@@ -1,7 +1,7 @@
 # Seek the middle way; avoid extremes.
 
 - **ID:** `moderation`
-- **Moral Rank:** 60.0 (overall rank 37; #37 in The 42)
+- **Moral Rank:** 59.6 (overall rank 37; #37 in The 42)
 - **Traditions (5):** Buddhism, Christianity, Confucianism, Greek philosophy, Judaism
 - **Quotes:** 6 (6 verified)
 - **Page:** https://42maxims.com/maxims/moderation/

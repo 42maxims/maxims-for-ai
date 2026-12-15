@@ -1,7 +1,7 @@
 # You reap what you sow.
 
 - **ID:** `you-reap-what-you-sow`
-- **Moral Rank:** 62.9 (overall rank 32; #32 in The 42)
+- **Moral Rank:** 62.4 (overall rank 32; #32 in The 42)
 - **Traditions (5):** Christianity, Hinduism, Judaism, Taoism, Yoruba tradition
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/you-reap-what-you-sow/

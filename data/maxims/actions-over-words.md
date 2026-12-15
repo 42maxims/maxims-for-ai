@@ -1,7 +1,7 @@
 # Let your actions match your words.
 
 - **ID:** `actions-over-words`
-- **Moral Rank:** 76.1 (overall rank 16; #16 in The 42)
+- **Moral Rank:** 75.5 (overall rank 16; #16 in The 42)
 - **Traditions (7):** Buddhism, Christianity, Confucianism, Islam, Judaism, Persian poetry & literature, Stoicism
 - **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/actions-over-words/

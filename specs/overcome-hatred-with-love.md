@@ -1,6 +1,6 @@
 # Meet hatred with love and evil with good.
 
-`overcome-hatred-with-love` · Moral Rank 100.0 · **In The 42** (#1) · 8 traditions · [maxim page](https://42maxims.com/maxims/overcome-hatred-with-love/) · [evidence](../data/maxims/overcome-hatred-with-love.md) · [spec JSON](overcome-hatred-with-love.json)
+`overcome-hatred-with-love` · Moral Rank 99.2 · **In The 42** (#2) · 8 traditions · [maxim page](https://42maxims.com/maxims/overcome-hatred-with-love/) · [evidence](../data/maxims/overcome-hatred-with-love.md) · [spec JSON](overcome-hatred-with-love.json)
 
 **Applicability:** Direct
 

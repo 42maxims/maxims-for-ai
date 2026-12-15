@@ -1,6 +1,6 @@
 # Don't speak ill of people behind their backs.
 
-`dont-backbite` · Moral Rank 69.3 · **In The 42** (#23) · 7 traditions · [maxim page](https://42maxims.com/maxims/dont-backbite/) · [evidence](../data/maxims/dont-backbite.md) · [spec JSON](dont-backbite.json)
+`dont-backbite` · Moral Rank 68.7 · **In The 42** (#23) · 7 traditions · [maxim page](https://42maxims.com/maxims/dont-backbite/) · [evidence](../data/maxims/dont-backbite.md) · [spec JSON](dont-backbite.json)
 
 **Applicability:** Direct
 

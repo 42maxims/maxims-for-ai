@@ -1,6 +1,6 @@
 # Rise to your work.
 
-`rise-to-your-work` · Moral Rank 46.1 · Emerging (#8: ranked just below the top 42) · 4 traditions · [maxim page](https://42maxims.com/maxims/rise-to-your-work/) · [evidence](../data/maxims/rise-to-your-work.md) · [spec JSON](rise-to-your-work.json)
+`rise-to-your-work` · Moral Rank 45.7 · Emerging (#8: ranked just below the top 42) · 4 traditions · [maxim page](https://42maxims.com/maxims/rise-to-your-work/) · [evidence](../data/maxims/rise-to-your-work.md) · [spec JSON](rise-to-your-work.json)
 
 **Applicability:** Partial (applies with adaptation)
 

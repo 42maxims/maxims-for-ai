@@ -1,6 +1,6 @@
 # Be humble; pride goes before a fall.
 
-`humility` · Moral Rank 63.8 · **In The 42** (#30) · 5 traditions · [maxim page](https://42maxims.com/maxims/humility/) · [evidence](../data/maxims/humility.md) · [spec JSON](humility.json)
+`humility` · Moral Rank 63.3 · **In The 42** (#31) · 5 traditions · [maxim page](https://42maxims.com/maxims/humility/) · [evidence](../data/maxims/humility.md) · [spec JSON](humility.json)
 
 **Applicability:** Direct
 

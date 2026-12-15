@@ -1,6 +1,6 @@
 # A few causes drive most results (the 80/20 rule).
 
-`vital-few` · Moral Rank 31.5 · Emerging (#14: ranked just below the top 42) · 4 traditions · [maxim page](https://42maxims.com/maxims/vital-few/) · [evidence](../data/maxims/vital-few.md) · [spec JSON](vital-few.json)
+`vital-few` · Moral Rank 35.6 · Emerging (#14: ranked just below the top 42) · 4 traditions · [maxim page](https://42maxims.com/maxims/vital-few/) · [evidence](../data/maxims/vital-few.md) · [spec JSON](vital-few.json)
 
 **Applicability:** Limited direct applicability
 

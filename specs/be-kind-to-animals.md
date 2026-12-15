@@ -1,6 +1,6 @@
 # Be kind to animals.
 
-`be-kind-to-animals` · Moral Rank 47.4 · Emerging (#5: ranked just below the top 42) · 4 traditions · [maxim page](https://42maxims.com/maxims/be-kind-to-animals/) · [evidence](../data/maxims/be-kind-to-animals.md) · [spec JSON](be-kind-to-animals.json)
+`be-kind-to-animals` · Moral Rank 47.1 · Emerging (#5: ranked just below the top 42) · 4 traditions · [maxim page](https://42maxims.com/maxims/be-kind-to-animals/) · [evidence](../data/maxims/be-kind-to-animals.md) · [spec JSON](be-kind-to-animals.json)
 
 **Applicability:** Direct
 

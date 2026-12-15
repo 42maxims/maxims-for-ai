@@ -1,7 +1,7 @@
 # Remember that you will die, and live well today.
 
 - **ID:** `remember-death`
-- **Moral Rank:** 76.1 (overall rank 15; #15 in The 42)
+- **Moral Rank:** 75.6 (overall rank 15; #15 in The 42)
 - **Traditions (6):** Buddhism, Christianity, Jainism, Judaism, Renaissance humanism, Stoicism
 - **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/remember-death/

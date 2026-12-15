@@ -1,7 +1,7 @@
 # Be kind to animals.
 
 - **ID:** `be-kind-to-animals`
-- **Moral Rank:** 47.4 (overall rank 47; Emerging #5: ranked just below the top 42)
+- **Moral Rank:** 47.1 (overall rank 47; Emerging #5: ranked just below the top 42)
 - **Traditions (4):** Buddhism, Islam, Jainism, Judaism
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/be-kind-to-animals/

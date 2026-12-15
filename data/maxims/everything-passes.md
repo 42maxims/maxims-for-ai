@@ -1,7 +1,7 @@
 # Everything passes; hold things lightly.
 
 - **ID:** `everything-passes`
-- **Moral Rank:** 72.0 (overall rank 18; #18 in The 42)
+- **Moral Rank:** 71.4 (overall rank 18; #18 in The 42)
 - **Traditions (7):** Buddhism, Christianity, Greek philosophy, Islam, Judaism, Stoicism, Taoism
 - **Quotes:** 7 (7 verified)
 - **Page:** https://42maxims.com/maxims/everything-passes/

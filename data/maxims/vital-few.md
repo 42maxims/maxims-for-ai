@@ -1,9 +1,9 @@
 # A few causes drive most results (the 80/20 rule).
 
 - **ID:** `vital-few`
-- **Moral Rank:** 31.5 (overall rank 56; Emerging #14: ranked just below the top 42)
+- **Moral Rank:** 35.6 (overall rank 56; Emerging #14: ranked just below the top 42)
 - **Traditions (4):** Christianity, Computer science, Management & engineering, Stoicism
-- **Quotes:** 4 (3 verified)
+- **Quotes:** 4 (4 verified)
 - **Page:** https://42maxims.com/maxims/vital-few/
 - **AI spec:** [specs/vital-few.md](../../specs/vital-few.md)
 
@@ -29,11 +29,11 @@ Try this: write your to-do list for tomorrow, then circle the one or two items t
 
 ## Quotes
 
-> For many outcomes, roughly 80% of consequences come from 20% of causes.
+> The "Pareto principle" has by this time become deeply rooted in our industrial literature. It is a shorthand name for the phenomenon that in any population which contributes to a common effect, a relative few of the contributors account for the bulk of the effect.
 >
-> — Joseph M. Juran (after Vilfredo Pareto), Pareto principle, as summarised by Wikipedia (paraphrase, not a direct quote) · Management & engineering · Modern (1800 – 1950)
+> — Joseph M. Juran (after Vilfredo Pareto), Joseph M. Juran, "The Non-Pareto Principle; Mea Culpa" (1974; Juran Institute archive PDF), p. 1, "Setting the record straight". Juran's own wording; he explains that he named the "vital few and trivial many" principle after Pareto · Management & engineering · Modern (1800 – 1950)
 
-- verification: **probable** · relation: expresses · licence: unstated · [source](https://en.wikipedia.org/wiki/Pareto_principle) · id `q-47c20d4285`
+- verification: **verified** · relation: expresses · licence: unstated · [source](https://www.juran.com/wp-content/uploads/2021/03/The-Non-Pareto-Principle-1974.pdf) · id `q-660487f745`
 
 > We should forget about small efficiencies, say about 97% of the time: premature optimization is the root of all evil. Yet we should not pass up our opportunities in that critical 3%.
 >

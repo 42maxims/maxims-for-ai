@@ -1,6 +1,6 @@
 # Seek the middle way; avoid extremes.
 
-`moderation` · Moral Rank 60.0 · **In The 42** (#37) · 5 traditions · [maxim page](https://42maxims.com/maxims/moderation/) · [evidence](../data/maxims/moderation.md) · [spec JSON](moderation.json)
+`moderation` · Moral Rank 59.6 · **In The 42** (#37) · 5 traditions · [maxim page](https://42maxims.com/maxims/moderation/) · [evidence](../data/maxims/moderation.md) · [spec JSON](moderation.json)
 
 **Applicability:** Direct
 

@@ -1,6 +1,6 @@
 # Give thanks.
 
-`gratitude` · Moral Rank 73.3 · **In The 42** (#17) · 7 traditions · [maxim page](https://42maxims.com/maxims/gratitude/) · [evidence](../data/maxims/gratitude.md) · [spec JSON](gratitude.json)
+`gratitude` · Moral Rank 72.8 · **In The 42** (#17) · 7 traditions · [maxim page](https://42maxims.com/maxims/gratitude/) · [evidence](../data/maxims/gratitude.md) · [spec JSON](gratitude.json)
 
 **Applicability:** Partial (applies with adaptation)
 

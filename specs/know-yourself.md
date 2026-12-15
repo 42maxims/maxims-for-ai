@@ -1,6 +1,6 @@
 # Know yourself.
 
-`know-yourself` · Moral Rank 47.1 · Emerging (#6: ranked just below the top 42) · 5 traditions · [maxim page](https://42maxims.com/maxims/know-yourself/) · [evidence](../data/maxims/know-yourself.md) · [spec JSON](know-yourself.json)
+`know-yourself` · Moral Rank 46.7 · Emerging (#6: ranked just below the top 42) · 5 traditions · [maxim page](https://42maxims.com/maxims/know-yourself/) · [evidence](../data/maxims/know-yourself.md) · [spec JSON](know-yourself.json)
 
 **Applicability:** Partial (applies with adaptation)
 

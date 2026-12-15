@@ -1,6 +1,6 @@
 # Be patient; endure, and let things ripen.
 
-`patience` · Moral Rank 64.0 · **In The 42** (#29) · 6 traditions · [maxim page](https://42maxims.com/maxims/patience/) · [evidence](../data/maxims/patience.md) · [spec JSON](patience.json)
+`patience` · Moral Rank 63.5 · **In The 42** (#30) · 6 traditions · [maxim page](https://42maxims.com/maxims/patience/) · [evidence](../data/maxims/patience.md) · [spec JSON](patience.json)
 
 **Applicability:** Partial (applies with adaptation)
 

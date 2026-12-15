@@ -1,6 +1,6 @@
 # Seek peace, and pursue it.
 
-`be-a-peacemaker` · Moral Rank 61.4 · **In The 42** (#34) · 6 traditions · [maxim page](https://42maxims.com/maxims/be-a-peacemaker/) · [evidence](../data/maxims/be-a-peacemaker.md) · [spec JSON](be-a-peacemaker.json)
+`be-a-peacemaker` · Moral Rank 61.0 · **In The 42** (#34) · 6 traditions · [maxim page](https://42maxims.com/maxims/be-a-peacemaker/) · [evidence](../data/maxims/be-a-peacemaker.md) · [spec JSON](be-a-peacemaker.json)
 
 **Applicability:** Direct
 

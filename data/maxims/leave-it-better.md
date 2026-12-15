@@ -1,9 +1,9 @@
 # Leave things better than you found them.
 
 - **ID:** `leave-it-better`
-- **Moral Rank:** 63.7 (overall rank 31; #31 in The 42)
+- **Moral Rank:** 67.7 (overall rank 25; #25 in The 42)
 - **Traditions (7):** Buddhism, Haudenosaunee (Iroquois) tradition, Islam, Judaism, Modern psychology & self-help, Scouting movement, Zoroastrianism
-- **Quotes:** 8 (7 verified)
+- **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/leave-it-better/
 - **AI spec:** [specs/leave-it-better.md](../../specs/leave-it-better.md)
 
@@ -29,11 +29,11 @@ Try this: today, leave one place better than you found it. Clear a shared table,
 
 ## Quotes
 
-> Leave this world a little better than you found it.
+> Try and leave this world a little better than you found it
 >
-> — Robert Baden-Powell, Last message to Scouts (published 1941); checked via Wikiquote, not the original. The sentence as printed begins "Try and leave this world…" (e.g. The Children's Newspaper, 8 March 1941, and Blassingame, Baden-Powell: Chief Scout of the World, 1966, both seen via Internet Archive full-text search); original manuscript not checked · Scouting movement · Modern (1800 – 1950)
+> — Robert Baden-Powell, Last message to Scouts (written before his death on 8 January 1941), closing paragraph. The line is the start of a longer sentence ("…, and when your turn comes to die you can die happy…"). Wording read in the Wikisource transcription (public domain) and a second transcription at boyscouttrail.com; the original manuscript and the 1941 printings were not checked · Scouting movement · Modern (1800 – 1950)
 
-- verification: **probable** · relation: expresses · licence: unstated · [source](https://en.wikiquote.org/wiki/Robert_Baden-Powell) · id `q-539eaa44c3`
+- verification: **verified** · relation: expresses · licence: unstated · [source](https://en.wikisource.org/wiki/Last_message_to_scouts) · id `q-d9b464013d`
 
 > Set your house in perfect order before you criticize the world.
 >

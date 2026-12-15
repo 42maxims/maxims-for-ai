@@ -1,7 +1,7 @@
 # Speak kindly, or keep silent.
 
 - **ID:** `guard-your-tongue`
-- **Moral Rank:** 89.9 (overall rank 6; #6 in The 42)
+- **Moral Rank:** 89.2 (overall rank 6; #6 in The 42)
 - **Traditions (8):** Ancient Egyptian wisdom literature, Buddhism, Christianity, Dakota (Sioux) tradition, Islam, Judaism, Stoicism, Tamil ethics (Tirukkural)
 - **Quotes:** 10 (10 verified)
 - **Page:** https://42maxims.com/maxims/guard-your-tongue/

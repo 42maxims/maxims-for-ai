@@ -1,6 +1,6 @@
 # Listen more than you speak.
 
-`listen-first` · Moral Rank 59.6 · **In The 42** (#38) · 4 traditions · [maxim page](https://42maxims.com/maxims/listen-first/) · [evidence](../data/maxims/listen-first.md) · [spec JSON](listen-first.json)
+`listen-first` · Moral Rank 59.2 · **In The 42** (#38) · 4 traditions · [maxim page](https://42maxims.com/maxims/listen-first/) · [evidence](../data/maxims/listen-first.md) · [spec JSON](listen-first.json)
 
 **Applicability:** Direct
 

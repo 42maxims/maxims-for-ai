@@ -1,7 +1,7 @@
 # Defend the widow, the orphan and the poor.
 
 - **ID:** `defend-the-vulnerable`
-- **Moral Rank:** 68.7 (overall rank 24; #24 in The 42)
+- **Moral Rank:** 68.1 (overall rank 24; #24 in The 42)
 - **Traditions (6):** Ancient Egyptian wisdom literature, Christianity, Confucianism, Islam, Judaism, Ancient Mesopotamia (Babylonian law)
 - **Quotes:** 11 (11 verified)
 - **Page:** https://42maxims.com/maxims/defend-the-vulnerable/

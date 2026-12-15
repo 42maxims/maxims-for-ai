@@ -1,6 +1,6 @@
 # Make time for stillness.
 
-`be-still` · Moral Rank 70.8 · **In The 42** (#20) · 6 traditions · [maxim page](https://42maxims.com/maxims/be-still/) · [evidence](../data/maxims/be-still.md) · [spec JSON](be-still.json)
+`be-still` · Moral Rank 70.3 · **In The 42** (#20) · 6 traditions · [maxim page](https://42maxims.com/maxims/be-still/) · [evidence](../data/maxims/be-still.md) · [spec JSON](be-still.json)
 
 **Applicability:** Limited direct applicability
 

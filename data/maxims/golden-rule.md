@@ -1,9 +1,9 @@
 # Treat others as you would wish to be treated.
 
 - **ID:** `golden-rule`
-- **Moral Rank:** 99.3 (overall rank 2; #2 in The 42)
+- **Moral Rank:** 100.0 (overall rank 1; #1 in The 42)
 - **Traditions (10):** Christianity, Confucianism, Enlightenment thought, Hinduism, Islam, Judaism, Mohism, Stoicism, Tamil ethics (Tirukkural), Taoism
-- **Quotes:** 13 (12 verified)
+- **Quotes:** 13 (13 verified)
 - **Page:** https://42maxims.com/maxims/golden-rule/
 - **AI spec:** [specs/golden-rule.md](../../specs/golden-rule.md)
 - **Lean theorems:** `tellTheTruth_of_goldenRule`, `dontBackbite_of_goldenRule`, `doNoHarm_of_goldenRule`, `keepYourWord_of_goldenRule`, `overcomeHatredWithLove_of_goldenRule`, `golden_rule_alone_entails_none`, `golden_rule_mixed_wishes_conflict`, `deontic_model_consistent` (https://42maxims.com/formal/)
@@ -92,9 +92,9 @@ Try it today. Pick one decision that touches someone else, such as an email, a r
 
 > It is to regard the state of others as one's own, the houses of others as one's own, the persons of others as one's self.
 >
-> — Mozi, Mozi, Book 4, Universal Love II, tr. W. P. Mei (1929). Wording checked via the page text shown in a web search index; the page itself blocks automated fetching, so not checked directly. · Mohism · Ancient (before 200 BCE)
+> — Mozi, Mozi, Book IV, ch. XV "Universal Love (II)", p. 82, in The Ethical and Political Works of Motse, tr. Yi-Pao Mei (London: Arthur Probsthain, 1929). Wording read in the Internet Archive scan of the 1929 book · Mohism · Ancient (before 200 BCE)
 
-- verification: **probable** · relation: similar · licence: unstated · translation: translation (W. P. Mei), as published on ctext.org · [source](https://ctext.org/mozi/universal-love-ii) · id `q-4c5a91385c`
+- verification: **verified** · relation: similar · licence: unstated · translation: Yi-Pao Mei (1929) · [source](https://archive.org/details/in.ernet.dli.2015.283868) · id `q-4c5a91385c`
 
 > He ought to pity the malignant tendencies of others; to rejoice over their excellences; to help them in their straits; to rescue them from their perils; to regard their gains as if they were his own, and their losses in the same way
 >

@@ -1,9 +1,9 @@
 # More choice does not always mean more happiness.
 
 - **ID:** `paradox-of-choice`
-- **Moral Rank:** 30.9 (overall rank 57; Emerging #15: ranked just below the top 42)
+- **Moral Rank:** 35.1 (overall rank 57; Emerging #15: ranked just below the top 42)
 - **Traditions (3):** Judaism, Modern psychology & self-help, Taoism
-- **Quotes:** 3 (2 verified)
+- **Quotes:** 3 (3 verified)
 - **Page:** https://42maxims.com/maxims/paradox-of-choice/
 - **AI spec:** [specs/paradox-of-choice.md](../../specs/paradox-of-choice.md)
 
@@ -29,11 +29,11 @@ Try this: choose one small decision this week, such as what to cook, what to wat
 
 ## Quotes
 
-> Eliminating consumer choices can greatly reduce anxiety for shoppers.
+> One effect, paradoxically, is that it produces paralysis rather than liberation. With so many options to choose from, people find it very difficult to choose at all.
 >
-> — Barry Schwartz, The Paradox of Choice (2004): summary via Wikipedia (paraphrase, not a direct quote) · Modern psychology & self-help · Contemporary (1950 – today)
+> — Barry Schwartz, Barry Schwartz, TEDGlobal 2005 talk "The paradox of choice" (at about 7:46), official TED transcript; the talk presents the argument of his book The Paradox of Choice (2004) · Modern psychology & self-help · Contemporary (1950 – today)
 
-- verification: **probable** · relation: expresses · licence: unstated · [source](https://en.wikipedia.org/wiki/The_Paradox_of_Choice) · id `q-cf62e46a75`
+- verification: **verified** · relation: expresses · licence: unstated · [source](https://www.ted.com/talks/barry_schwartz_the_paradox_of_choice/transcript?language=en) · id `q-649b607033`
 
 > He whose (desires) are few gets them; he whose (desires) are many goes astray.
 >

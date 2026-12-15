@@ -1,7 +1,7 @@
 # Meet hatred with love and evil with good.
 
 - **ID:** `overcome-hatred-with-love`
-- **Moral Rank:** 100.0 (overall rank 1; #1 in The 42)
+- **Moral Rank:** 99.2 (overall rank 2; #2 in The 42)
 - **Traditions (8):** Buddhism, Christianity, Islam, Judaism, Rationalism, Stoicism, Tamil ethics (Tirukkural), Taoism
 - **Quotes:** 9 (9 verified)
 - **Page:** https://42maxims.com/maxims/overcome-hatred-with-love/

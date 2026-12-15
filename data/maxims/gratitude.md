@@ -1,7 +1,7 @@
 # Give thanks.
 
 - **ID:** `gratitude`
-- **Moral Rank:** 73.3 (overall rank 17; #17 in The 42)
+- **Moral Rank:** 72.8 (overall rank 17; #17 in The 42)
 - **Traditions (7):** Buddhism, Christianity, 19th-century German philosophy, Islam, Judaism, Modern psychology & self-help, Tamil ethics (Tirukkural)
 - **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/gratitude/

@@ -1,6 +1,6 @@
 # Everything passes; hold things lightly.
 
-`everything-passes` · Moral Rank 72.0 · **In The 42** (#18) · 7 traditions · [maxim page](https://42maxims.com/maxims/everything-passes/) · [evidence](../data/maxims/everything-passes.md) · [spec JSON](everything-passes.json)
+`everything-passes` · Moral Rank 71.4 · **In The 42** (#18) · 7 traditions · [maxim page](https://42maxims.com/maxims/everything-passes/) · [evidence](../data/maxims/everything-passes.md) · [spec JSON](everything-passes.json)
 
 **Applicability:** Limited direct applicability
 

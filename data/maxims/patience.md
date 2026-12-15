@@ -1,7 +1,7 @@
 # Be patient; endure, and let things ripen.
 
 - **ID:** `patience`
-- **Moral Rank:** 64.0 (overall rank 29; #29 in The 42)
+- **Moral Rank:** 63.5 (overall rank 30; #30 in The 42)
 - **Traditions (6):** Christianity, Confucianism, Islam, Judaism, Persian poetry & literature, Stoicism
 - **Quotes:** 7 (7 verified)
 - **Page:** https://42maxims.com/maxims/patience/

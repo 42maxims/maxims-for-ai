@@ -1,6 +1,6 @@
 # Do what is right, even when you are afraid.
 
-`courage` · Moral Rank 82.4 · **In The 42** (#10) · 7 traditions · [maxim page](https://42maxims.com/maxims/courage/) · [evidence](../data/maxims/courage.md) · [spec JSON](courage.json)
+`courage` · Moral Rank 81.8 · **In The 42** (#10) · 7 traditions · [maxim page](https://42maxims.com/maxims/courage/) · [evidence](../data/maxims/courage.md) · [spec JSON](courage.json)
 
 **Applicability:** Direct
 

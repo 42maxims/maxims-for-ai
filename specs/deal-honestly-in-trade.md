@@ -1,6 +1,6 @@
 # Give full measure: deal honestly in trade.
 
-`deal-honestly-in-trade` · Moral Rank 39.7 · Emerging (#10: ranked just below the top 42) · 3 traditions · [maxim page](https://42maxims.com/maxims/deal-honestly-in-trade/) · [evidence](../data/maxims/deal-honestly-in-trade.md) · [spec JSON](deal-honestly-in-trade.json)
+`deal-honestly-in-trade` · Moral Rank 39.4 · Emerging (#10: ranked just below the top 42) · 3 traditions · [maxim page](https://42maxims.com/maxims/deal-honestly-in-trade/) · [evidence](../data/maxims/deal-honestly-in-trade.md) · [spec JSON](deal-honestly-in-trade.json)
 
 **Applicability:** Direct
 

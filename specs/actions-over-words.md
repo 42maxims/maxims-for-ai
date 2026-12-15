@@ -1,6 +1,6 @@
 # Let your actions match your words.
 
-`actions-over-words` · Moral Rank 76.1 · **In The 42** (#16) · 7 traditions · [maxim page](https://42maxims.com/maxims/actions-over-words/) · [evidence](../data/maxims/actions-over-words.md) · [spec JSON](actions-over-words.json)
+`actions-over-words` · Moral Rank 75.5 · **In The 42** (#16) · 7 traditions · [maxim page](https://42maxims.com/maxims/actions-over-words/) · [evidence](../data/maxims/actions-over-words.md) · [spec JSON](actions-over-words.json)
 
 **Applicability:** Direct
 

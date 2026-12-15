@@ -1,7 +1,7 @@
 # Make time for stillness.
 
 - **ID:** `be-still`
-- **Moral Rank:** 70.8 (overall rank 20; #20 in The 42)
+- **Moral Rank:** 70.3 (overall rank 20; #20 in The 42)
 - **Traditions (6):** Christianity, Dakota (Sioux) tradition, Judaism, Renaissance humanism, Stoicism, Taoism
 - **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/be-still/

@@ -1,9 +1,9 @@
 # Ability grows with effort; measure yourself against who you were yesterday.
 
 - **ID:** `growth-mindset`
-- **Moral Rank:** 50.4 (overall rank 46; Emerging #4: ranked just below the top 42)
+- **Moral Rank:** 50.7 (overall rank 45; Emerging #3: ranked just below the top 42)
 - **Traditions (4):** Buddhism, Christianity, Confucianism, Modern psychology & self-help
-- **Quotes:** 5 (4 verified)
+- **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/growth-mindset/
 - **AI spec:** [specs/growth-mindset.md](../../specs/growth-mindset.md)
 
@@ -35,11 +35,11 @@ Try this: pick a skill you want to improve, and write down where you are today i
 
 - verification: **verified** · relation: expresses · licence: unstated · [source](https://books.google.com/books/about/12_Rules_for_Life.html?id=sxVHDwAAQBAJ) · id `q-a52fb2421a`
 
-> People with a growth mindset believe their abilities can be developed through effort and learning.
+> This growth mindset is based on the belief that your basic qualities are things you can cultivate through your efforts.
 >
-> — Carol S. Dweck, Mindset (2006): summary of the idea via Wikipedia (paraphrase, not a direct quote) · Modern psychology & self-help · Contemporary (1950 – today)
+> — Carol S. Dweck, Mindset: The New Psychology of Success (Random House, 2006), ch. 1 "The Mindsets", p. 7. Wording checked against a scan of the book and as quoted on The Marginalian · Modern psychology & self-help · Contemporary (1950 – today)
 
-- verification: **probable** · relation: expresses · licence: unstated · [source](https://en.wikipedia.org/wiki/Mindset_(book)) · id `q-eb1b6eb163`
+- verification: **verified** · relation: expresses · licence: unstated · [source](https://www.themarginalian.org/2014/01/29/carol-dweck-mindset/) · id `q-c10942610d`
 
 > Let a wise man blow off the impurities of his self, as a smith blows off the impurities of silver one by one, little by little, and from time to time.
 >

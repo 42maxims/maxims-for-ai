@@ -1,7 +1,7 @@
 # Choose your companions wisely.
 
 - **ID:** `choose-your-friends`
-- **Moral Rank:** 78.0 (overall rank 13; #13 in The 42)
+- **Moral Rank:** 77.4 (overall rank 13; #13 in The 42)
 - **Traditions (7):** Buddhism, Christianity, Confucianism, Greek philosophy, Islam, Judaism, Stoicism
 - **Quotes:** 7 (7 verified)
 - **Page:** https://42maxims.com/maxims/choose-your-friends/

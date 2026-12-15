@@ -1,7 +1,7 @@
 # Welcome the stranger.
 
 - **ID:** `welcome-the-stranger`
-- **Moral Rank:** 77.5 (overall rank 14; #14 in The 42)
+- **Moral Rank:** 76.9 (overall rank 14; #14 in The 42)
 - **Traditions (6):** Christianity, Dakota (Sioux) tradition, Ancient Greek epic & drama, Hinduism, Islam, Judaism
 - **Quotes:** 6 (6 verified)
 - **Page:** https://42maxims.com/maxims/welcome-the-stranger/

@@ -1,7 +1,7 @@
 # Keep it simple.
 
 - **ID:** `keep-it-simple`
-- **Moral Rank:** 39.3 (overall rank 53; Emerging #11: ranked just below the top 42)
+- **Moral Rank:** 39.0 (overall rank 53; Emerging #11: ranked just below the top 42)
 - **Traditions (4):** Judaism, Management & engineering, Popular philosophy, Taoism, Transcendentalism
 - **Quotes:** 5 (3 verified)
 - **Page:** https://42maxims.com/maxims/keep-it-simple/
@@ -31,9 +31,9 @@ Try this: choose one place where things have piled up, a drawer, a to-do list, a
 
 > Keep it simple, stupid.
 >
-> — Kelly Johnson (reported), Reportedly coined at Lockheed Skunk Works; attribution per Wikipedia · Management & engineering · Contemporary (1950 – today)
+> — Kelly Johnson (reported), Reported by Ben R. Rich in the National Academy of Sciences Biographical Memoir "Clarence Leonard (Kelly) Johnson, 1910–1990" (vol. 67, 1995), p. 232: "Keep it simple, stupid—KISS—is our constant reminder." Rich, Johnson's successor at the Skunk Works, gives it as the Skunk Works motto; the phrase is not shown to have been coined by Johnson, and a 1960 US Navy "Project KISS" is also on record (per Wikipedia). Kept probable because the memoir reports the phrase rather than recording Johnson's own words · Management & engineering · Contemporary (1950 – today)
 
-- verification: **probable** · relation: expresses · licence: unstated · [source](https://en.wikipedia.org/wiki/KISS_principle) · id `q-93be0e086c`
+- verification: **probable** · relation: expresses · licence: unstated · [source](https://www.nasonline.org/wp-content/uploads/2024/06/johnson-clarence.pdf) · id `q-93be0e086c`
 
 > Our life is frittered away by detail. … Simplify, simplify.
 >

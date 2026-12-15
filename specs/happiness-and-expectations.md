@@ -1,6 +1,6 @@
 # Happiness is reality minus expectations.
 
-`happiness-and-expectations` · Moral Rank 50.4 · Emerging (#3: ranked just below the top 42) · 6 traditions · [maxim page](https://42maxims.com/maxims/happiness-and-expectations/) · [evidence](../data/maxims/happiness-and-expectations.md) · [spec JSON](happiness-and-expectations.json)
+`happiness-and-expectations` · Moral Rank 51.3 · Emerging (#2: ranked just below the top 42) · 6 traditions · [maxim page](https://42maxims.com/maxims/happiness-and-expectations/) · [evidence](../data/maxims/happiness-and-expectations.md) · [spec JSON](happiness-and-expectations.json)
 
 **Applicability:** Partial (applies with adaptation)
 
