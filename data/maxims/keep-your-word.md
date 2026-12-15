@@ -1,7 +1,7 @@
 # Keep your promises; let your yes mean yes.
 
 - **ID:** `keep-your-word`
-- **Moral Rank:** 60.0 (overall rank 36; #36 in The 42)
+- **Moral Rank:** 60.0 (overall rank 37; #37 in The 42)
 - **Traditions (5):** Christianity, Confucianism, Islam, Judaism, Zoroastrianism
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/keep-your-word/

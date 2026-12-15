@@ -1,6 +1,6 @@
 # Craving is the root of suffering.
 
-`desire-is-the-root-of-suffering` · Moral Rank 60.9 · **In The 42** (#35) · 5 traditions · [maxim page](https://42maxims.com/maxims/desire-is-the-root-of-suffering/) · [evidence](../data/maxims/desire-is-the-root-of-suffering.md) · [spec JSON](desire-is-the-root-of-suffering.json)
+`desire-is-the-root-of-suffering` · Moral Rank 60.9 · **In The 42** (#36) · 5 traditions · [maxim page](https://42maxims.com/maxims/desire-is-the-root-of-suffering/) · [evidence](../data/maxims/desire-is-the-root-of-suffering.md) · [spec JSON](desire-is-the-root-of-suffering.json)
 
 **Applicability:** Limited direct applicability
 

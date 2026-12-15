@@ -1,7 +1,7 @@
 # Be present: the here and now is where life happens.
 
 - **ID:** `be-present`
-- **Moral Rank:** 70.4 (overall rank 19; #19 in The 42)
+- **Moral Rank:** 70.4 (overall rank 20; #20 in The 42)
 - **Traditions (6):** Christianity, 19th-century German philosophy, Judaism, Modern psychology & self-help, Stoicism, Western interpreters of Zen & Taoism
 - **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/be-present/

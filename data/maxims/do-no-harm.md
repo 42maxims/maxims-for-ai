@@ -1,7 +1,7 @@
 # First, do no harm.
 
 - **ID:** `do-no-harm`
-- **Moral Rank:** 61.4 (overall rank 33; #33 in The 42)
+- **Moral Rank:** 61.4 (overall rank 34; #34 in The 42)
 - **Traditions (5):** Buddhism, Christianity, Hippocratic medicine, Jainism, Judaism
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/do-no-harm/

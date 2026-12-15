@@ -1,7 +1,7 @@
 # Find meaning in the struggle itself.
 
 - **ID:** `embrace-the-struggle`
-- **Moral Rank:** 57.1 (overall rank 39; #39 in The 42)
+- **Moral Rank:** 57.1 (overall rank 40; #40 in The 42)
 - **Traditions (5):** Christianity, Comparative mythology, Existentialism / Absurdism, Modern psychology & self-help, Stoicism
 - **Quotes:** 6 (6 verified)
 - **Page:** https://42maxims.com/maxims/embrace-the-struggle/

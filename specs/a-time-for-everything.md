@@ -1,6 +1,6 @@
 # There is a time for everything; give your days a rhythm.
 
-`a-time-for-everything` · Moral Rank 50.2 · Emerging (#4: ranked just below the top 42) · 3 traditions · [maxim page](https://42maxims.com/maxims/a-time-for-everything/) · [evidence](../data/maxims/a-time-for-everything.md) · [spec JSON](a-time-for-everything.json)
+`a-time-for-everything` · Moral Rank 53.3 · Emerging (#2: ranked just below the top 42) · 4 traditions · [maxim page](https://42maxims.com/maxims/a-time-for-everything/) · [evidence](../data/maxims/a-time-for-everything.md) · [spec JSON](a-time-for-everything.json)
 
 **Applicability:** Partial (applies with adaptation)
 

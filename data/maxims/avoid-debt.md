@@ -1,7 +1,7 @@
 # Don't live in debt.
 
 - **ID:** `avoid-debt`
-- **Moral Rank:** 53.0 (overall rank 43; Emerging #1: ranked just below the top 42)
+- **Moral Rank:** 53.0 (overall rank 45; Emerging #3: ranked just below the top 42)
 - **Traditions (5):** Christianity, English poetry & literature, Enlightenment thought, Greek philosophy, Judaism
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/avoid-debt/

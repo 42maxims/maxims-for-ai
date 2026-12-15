@@ -1,8 +1,8 @@
 # Happiness is reality minus expectations.
 
 - **ID:** `happiness-and-expectations`
-- **Moral Rank:** 51.3 (overall rank 44; Emerging #2: ranked just below the top 42)
-- **Traditions (6):** Christianity, Judaism, Modern psychology & self-help, Popular / anonymous sayings, Rationalism, Stoicism, Taoism
+- **Moral Rank:** 62.1 (overall rank 33; #33 in The 42)
+- **Traditions (7):** Christianity, Judaism, Modern psychology & self-help, Popular / anonymous sayings, Rationalism, Stoicism, Taoism
 - **Quotes:** 7 (6 verified)
 - **Page:** https://42maxims.com/maxims/happiness-and-expectations/
 - **AI spec:** [specs/happiness-and-expectations.md](../../specs/happiness-and-expectations.md)
@@ -31,9 +31,9 @@ Try this: tonight, think about one thing that disappointed you today. Ask what y
 
 > Happiness equals reality minus expectations.
 >
-> — Anonymous / popular saying, Origin not established; widely circulated online · Popular / anonymous sayings · Contemporary (1950 – today)
+> — Anonymous / popular saying, Anonymous saying; earliest known print: Edward E. Ford and Robert L. Zorn, Why Marriage? (Niles, IL: Argus Communications, 1974), p. 121, “Someone once said: Happiness equals Reality minus Expectations”. Checked via Barry Popik’s transcription of that page, not the book itself · Popular / anonymous sayings · Contemporary (1950 – today)
 
-- verification: **unverified** · relation: expresses · licence: unstated · id `q-ca4c99428a`
+- verification: **probable** · relation: expresses · licence: unstated · [source](https://barrypopik.com/blog/happiness-equals-reality-minus-expectations) · id `q-ca4c99428a`
 
 > My third maxim was to endeavor always to conquer myself rather than fortune, and change my desires rather than the order of the world.
 >

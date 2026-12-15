@@ -1,9 +1,9 @@
 # There is a time for everything; give your days a rhythm.
 
 - **ID:** `a-time-for-everything`
-- **Moral Rank:** 50.2 (overall rank 46; Emerging #4: ranked just below the top 42)
-- **Traditions (3):** Buddhism, Enlightenment thought, Judaism, Stoicism
-- **Quotes:** 5 (4 verified)
+- **Moral Rank:** 53.3 (overall rank 44; Emerging #2: ranked just below the top 42)
+- **Traditions (4):** Buddhism, Enlightenment thought, Judaism, Stoicism
+- **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/a-time-for-everything/
 - **AI spec:** [specs/a-time-for-everything.md](../../specs/a-time-for-everything.md)
 
@@ -35,11 +35,11 @@ Try this: choose one part of your day that is currently unpredictable, such as w
 
 - verification: **verified** · relation: expresses · licence: public-domain · translation: King James Version (public domain) · [source](https://www.biblegateway.com/passage/?search=Ecclesiastes+3%3A1&version=KJV) · id `q-fbd9da129f`
 
-> Wake up and eat at the same time every day; structure and schedule support practice.
+> Mendicants, I eat my food in one sitting per day. Doing so, I find that I’m healthy and well, nimble, strong, and living comfortably. You too should eat your food in one sitting per day.
 >
-> — Buddhist monastic routine (popular summary), From the project seed notes (video https://youtu.be/OevzUnEY5KQ); not checked against a text · Buddhism · Contemporary (1950 – today)
+> — The Buddha, Bhaddāli Sutta, Majjhima Nikāya 65, §2 (mn65:2.1–2.3), tr. Bhikkhu Sujato (SuttaCentral) · Buddhism · Ancient (before 200 BCE)
 
-- verification: **unverified** · relation: partial · licence: unstated · id `q-52ba23de8f`
+- verification: **verified** · relation: partial · licence: unstated · translation: Bhikkhu Sujato (SuttaCentral) · [source](https://suttacentral.net/mn65/en/sujato) · id `q-108c03ff9c`
 
 > Nothing for me is too early nor too late, which is in due time for thee. Everything is fruit to me which thy seasons bring, O Nature:
 >

@@ -1,7 +1,7 @@
 # Admit your mistakes and put them right.
 
 - **ID:** `own-your-mistakes`
-- **Moral Rank:** 69.7 (overall rank 21; #21 in The 42)
+- **Moral Rank:** 69.7 (overall rank 22; #22 in The 42)
 - **Traditions (6):** Bahá’í Faith, Buddhism, Christianity, Confucianism, Judaism, Management & engineering
 - **Quotes:** 6 (6 verified)
 - **Page:** https://42maxims.com/maxims/own-your-mistakes/
