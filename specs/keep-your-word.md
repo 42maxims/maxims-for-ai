@@ -1,6 +1,6 @@
 # Keep your promises; let your yes mean yes.
 
-`keep-your-word` · Moral Rank 60.5 · **In The 42** (#36) · 5 traditions · [maxim page](https://42maxims.com/maxims/keep-your-word/) · [evidence](../data/maxims/keep-your-word.md) · [spec JSON](keep-your-word.json)
+`keep-your-word` · Moral Rank 60.0 · **In The 42** (#36) · 5 traditions · [maxim page](https://42maxims.com/maxims/keep-your-word/) · [evidence](../data/maxims/keep-your-word.md) · [spec JSON](keep-your-word.json)
 
 **Applicability:** Direct
 

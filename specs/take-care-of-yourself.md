@@ -1,6 +1,6 @@
 # Treat yourself like someone you are responsible for helping.
 
-`take-care-of-yourself` · Moral Rank 35.9 · Emerging (#13: ranked just below the top 42) · 3 traditions · [maxim page](https://42maxims.com/maxims/take-care-of-yourself/) · [evidence](../data/maxims/take-care-of-yourself.md) · [spec JSON](take-care-of-yourself.json)
+`take-care-of-yourself` · Moral Rank 35.6 · Emerging (#13: ranked just below the top 42) · 3 traditions · [maxim page](https://42maxims.com/maxims/take-care-of-yourself/) · [evidence](../data/maxims/take-care-of-yourself.md) · [spec JSON](take-care-of-yourself.json)
 
 **Applicability:** Partial (applies with adaptation)
 

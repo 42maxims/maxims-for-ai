@@ -1,6 +1,6 @@
 # Do your work wholeheartedly and with skill.
 
-`mastery` · Moral Rank 66.4 · **In The 42** (#26) · 6 traditions · [maxim page](https://42maxims.com/maxims/mastery/) · [evidence](../data/maxims/mastery.md) · [spec JSON](mastery.json)
+`mastery` · Moral Rank 65.9 · **In The 42** (#27) · 6 traditions · [maxim page](https://42maxims.com/maxims/mastery/) · [evidence](../data/maxims/mastery.md) · [spec JSON](mastery.json)
 
 **Applicability:** Direct
 

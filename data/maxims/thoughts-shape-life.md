@@ -1,9 +1,9 @@
 # Your thoughts shape your life.
 
 - **ID:** `thoughts-shape-life`
-- **Moral Rank:** 64.5 (overall rank 28; #28 in The 42)
+- **Moral Rank:** 64.8 (overall rank 29; #29 in The 42)
 - **Traditions (7):** Buddhism, Christianity, Hinduism, Judaism, Modern psychology & self-help, Popular / anonymous sayings, Rationalism, Stoicism
-- **Quotes:** 11 (9 verified)
+- **Quotes:** 11 (10 verified)
 - **Page:** https://42maxims.com/maxims/thoughts-shape-life/
 - **AI spec:** [specs/thoughts-shape-life.md](../../specs/thoughts-shape-life.md)
 
@@ -73,9 +73,9 @@ Try this: tonight, notice one thought that has been repeating itself, and ask wh
 
 > We have two natures within us, both struggling for mastery. Which one will dominate us? It depends on which one we feed.
 >
-> — Billy Graham, The Holy Spirit: Activating God's Power in Your Life (1978), ch. 7 "The Christian's Inner Struggle", p. 92; wording checked via Wikipedia's quotation of Graham (book page not opened). The popular 'two wolves' Cherokee version is a later retelling of this dogs parable. · Christianity · Contemporary (1950 – today)
+> — Billy Graham, The Holy Spirit: Activating God's Power in Your Life (Word Books, 1978), ch. 7 "The Christian's Inner Struggle". Wording read in the 1988 Thomas Nelson edition of the book (same chapter); the 1978 printing and its page number were not checked. The chapter opens with a story of two dogs, one fed and one starved; the popular 'two wolves' Cherokee version is a later retelling · Christianity · Contemporary (1950 – today)
 
-- verification: **probable** · relation: similar · licence: unstated · [source](https://en.wikipedia.org/wiki/Two_Wolves) · id `q-e015eb4dc2`
+- verification: **verified** · relation: similar · licence: unstated · [source](https://en.wikipedia.org/wiki/Two_Wolves) · id `q-e015eb4dc2`
 
 > There are two wolves inside you — one good, one bad. Which one wins? The one you feed.
 >

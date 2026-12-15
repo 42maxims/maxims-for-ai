@@ -1,7 +1,7 @@
 # Be slow to anger; master yourself.
 
 - **ID:** `master-your-anger`
-- **Moral Rank:** 89.6 (overall rank 7; #7 in The 42)
+- **Moral Rank:** 88.9 (overall rank 7; #7 in The 42)
 - **Traditions (8):** Ancient Egyptian wisdom literature, Buddhism, Christianity, Islam, Jainism, Early Japanese thought (Shōtoku), Judaism, Yoruba tradition
 - **Quotes:** 9 (9 verified)
 - **Page:** https://42maxims.com/maxims/master-your-anger/

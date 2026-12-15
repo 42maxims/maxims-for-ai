@@ -1,7 +1,7 @@
 # Rise to your work.
 
 - **ID:** `rise-to-your-work`
-- **Moral Rank:** 46.1 (overall rank 50; Emerging #8: ranked just below the top 42)
+- **Moral Rank:** 45.7 (overall rank 50; Emerging #8: ranked just below the top 42)
 - **Traditions (4):** Buddhism, Christianity, Judaism, Stoicism
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/rise-to-your-work/

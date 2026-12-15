@@ -1,6 +1,6 @@
 # More choice does not always mean more happiness.
 
-`paradox-of-choice` · Moral Rank 30.9 · Emerging (#15: ranked just below the top 42) · 3 traditions · [maxim page](https://42maxims.com/maxims/paradox-of-choice/) · [evidence](../data/maxims/paradox-of-choice.md) · [spec JSON](paradox-of-choice.json)
+`paradox-of-choice` · Moral Rank 35.1 · Emerging (#15: ranked just below the top 42) · 3 traditions · [maxim page](https://42maxims.com/maxims/paradox-of-choice/) · [evidence](../data/maxims/paradox-of-choice.md) · [spec JSON](paradox-of-choice.json)
 
 **Applicability:** Limited direct applicability
 

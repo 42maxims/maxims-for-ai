@@ -1,7 +1,7 @@
 # Be humble; pride goes before a fall.
 
 - **ID:** `humility`
-- **Moral Rank:** 63.8 (overall rank 30; #30 in The 42)
+- **Moral Rank:** 63.3 (overall rank 31; #31 in The 42)
 - **Traditions (5):** Ancient Egyptian wisdom literature, Christianity, Judaism, Modern psychology & self-help, Taoism
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/humility/

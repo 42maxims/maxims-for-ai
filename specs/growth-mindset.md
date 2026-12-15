@@ -1,6 +1,6 @@
 # Ability grows with effort; measure yourself against who you were yesterday.
 
-`growth-mindset` · Moral Rank 50.4 · Emerging (#4: ranked just below the top 42) · 4 traditions · [maxim page](https://42maxims.com/maxims/growth-mindset/) · [evidence](../data/maxims/growth-mindset.md) · [spec JSON](growth-mindset.json)
+`growth-mindset` · Moral Rank 50.7 · Emerging (#3: ranked just below the top 42) · 4 traditions · [maxim page](https://42maxims.com/maxims/growth-mindset/) · [evidence](../data/maxims/growth-mindset.md) · [spec JSON](growth-mindset.json)
 
 **Applicability:** Partial (applies with adaptation)
 

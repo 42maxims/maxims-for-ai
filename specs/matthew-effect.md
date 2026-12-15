@@ -1,6 +1,6 @@
 # Advantage tends to compound: those who have, get more.
 
-`matthew-effect` · Moral Rank 25.2 · Emerging (#16: ranked just below the top 42) · 2 traditions · [maxim page](https://42maxims.com/maxims/matthew-effect/) · [evidence](../data/maxims/matthew-effect.md) · [spec JSON](matthew-effect.json)
+`matthew-effect` · Moral Rank 25.0 · Emerging (#16: ranked just below the top 42) · 2 traditions · [maxim page](https://42maxims.com/maxims/matthew-effect/) · [evidence](../data/maxims/matthew-effect.md) · [spec JSON](matthew-effect.json)
 
 **Applicability:** Limited direct applicability
 

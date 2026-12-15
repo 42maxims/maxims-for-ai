@@ -1,6 +1,6 @@
 # Treat others as you would wish to be treated.
 
-`golden-rule` · Moral Rank 99.3 · **In The 42** (#2) · 10 traditions · [maxim page](https://42maxims.com/maxims/golden-rule/) · [evidence](../data/maxims/golden-rule.md) · [spec JSON](golden-rule.json)
+`golden-rule` · Moral Rank 100.0 · **In The 42** (#1) · 10 traditions · [maxim page](https://42maxims.com/maxims/golden-rule/) · [evidence](../data/maxims/golden-rule.md) · [spec JSON](golden-rule.json)
 
 **Applicability:** Direct
 

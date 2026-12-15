@@ -1,6 +1,6 @@
 # Find meaning in the struggle itself.
 
-`embrace-the-struggle` · Moral Rank 57.5 · **In The 42** (#39) · 5 traditions · [maxim page](https://42maxims.com/maxims/embrace-the-struggle/) · [evidence](../data/maxims/embrace-the-struggle.md) · [spec JSON](embrace-the-struggle.json)
+`embrace-the-struggle` · Moral Rank 57.1 · **In The 42** (#39) · 5 traditions · [maxim page](https://42maxims.com/maxims/embrace-the-struggle/) · [evidence](../data/maxims/embrace-the-struggle.md) · [spec JSON](embrace-the-struggle.json)
 
 **Applicability:** Partial (applies with adaptation)
 

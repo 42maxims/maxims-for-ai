@@ -1,6 +1,6 @@
 # You reap what you sow.
 
-`you-reap-what-you-sow` · Moral Rank 62.9 · **In The 42** (#32) · 5 traditions · [maxim page](https://42maxims.com/maxims/you-reap-what-you-sow/) · [evidence](../data/maxims/you-reap-what-you-sow.md) · [spec JSON](you-reap-what-you-sow.json)
+`you-reap-what-you-sow` · Moral Rank 62.4 · **In The 42** (#32) · 5 traditions · [maxim page](https://42maxims.com/maxims/you-reap-what-you-sow/) · [evidence](../data/maxims/you-reap-what-you-sow.md) · [spec JSON](you-reap-what-you-sow.json)
 
 **Applicability:** Partial (applies with adaptation)
 

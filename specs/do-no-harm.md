@@ -1,6 +1,6 @@
 # First, do no harm.
 
-`do-no-harm` · Moral Rank 61.9 · **In The 42** (#33) · 5 traditions · [maxim page](https://42maxims.com/maxims/do-no-harm/) · [evidence](../data/maxims/do-no-harm.md) · [spec JSON](do-no-harm.json)
+`do-no-harm` · Moral Rank 61.4 · **In The 42** (#33) · 5 traditions · [maxim page](https://42maxims.com/maxims/do-no-harm/) · [evidence](../data/maxims/do-no-harm.md) · [spec JSON](do-no-harm.json)
 
 **Applicability:** Direct
 

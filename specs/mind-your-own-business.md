@@ -1,6 +1,6 @@
 # Mind your own business.
 
-`mind-your-own-business` · Moral Rank 46.4 · Emerging (#7: ranked just below the top 42) · 5 traditions · [maxim page](https://42maxims.com/maxims/mind-your-own-business/) · [evidence](../data/maxims/mind-your-own-business.md) · [spec JSON](mind-your-own-business.json)
+`mind-your-own-business` · Moral Rank 46.0 · Emerging (#7: ranked just below the top 42) · 5 traditions · [maxim page](https://42maxims.com/maxims/mind-your-own-business/) · [evidence](../data/maxims/mind-your-own-business.md) · [spec JSON](mind-your-own-business.json)
 
 **Applicability:** Direct
 

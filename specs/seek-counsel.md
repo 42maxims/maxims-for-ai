@@ -1,6 +1,6 @@
 # Seek counsel: don't decide big things alone.
 
-`seek-counsel` · Moral Rank 80.8 · **In The 42** (#12) · 8 traditions · [maxim page](https://42maxims.com/maxims/seek-counsel/) · [evidence](../data/maxims/seek-counsel.md) · [spec JSON](seek-counsel.json)
+`seek-counsel` · Moral Rank 80.2 · **In The 42** (#12) · 8 traditions · [maxim page](https://42maxims.com/maxims/seek-counsel/) · [evidence](../data/maxims/seek-counsel.md) · [spec JSON](seek-counsel.json)
 
 **Applicability:** Direct
 

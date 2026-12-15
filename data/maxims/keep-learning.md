@@ -1,7 +1,7 @@
 # Keep learning, all your life.
 
 - **ID:** `keep-learning`
-- **Moral Rank:** 57.5 (overall rank 40; #40 in The 42)
+- **Moral Rank:** 57.1 (overall rank 40; #40 in The 42)
 - **Traditions (4):** Confucianism, Islam, Judaism, Tamil ethics (Tirukkural)
 - **Quotes:** 6 (6 verified)
 - **Page:** https://42maxims.com/maxims/keep-learning/

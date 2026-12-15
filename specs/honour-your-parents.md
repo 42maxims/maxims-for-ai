@@ -1,6 +1,6 @@
 # Honour your father and your mother.
 
-`honour-your-parents` · Moral Rank 66.6 · **In The 42** (#25) · 5 traditions · [maxim page](https://42maxims.com/maxims/honour-your-parents/) · [evidence](../data/maxims/honour-your-parents.md) · [spec JSON](honour-your-parents.json)
+`honour-your-parents` · Moral Rank 66.1 · **In The 42** (#26) · 5 traditions · [maxim page](https://42maxims.com/maxims/honour-your-parents/) · [evidence](../data/maxims/honour-your-parents.md) · [spec JSON](honour-your-parents.json)
 
 **Applicability:** Partial (applies with adaptation)
 

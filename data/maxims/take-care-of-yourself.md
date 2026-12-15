@@ -1,7 +1,7 @@
 # Treat yourself like someone you are responsible for helping.
 
 - **ID:** `take-care-of-yourself`
-- **Moral Rank:** 35.9 (overall rank 55; Emerging #13: ranked just below the top 42)
+- **Moral Rank:** 35.6 (overall rank 55; Emerging #13: ranked just below the top 42)
 - **Traditions (3):** Buddhism, Christianity, Modern psychology & self-help
 - **Quotes:** 3 (3 verified)
 - **Page:** https://42maxims.com/maxims/take-care-of-yourself/

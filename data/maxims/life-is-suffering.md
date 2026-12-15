@@ -1,7 +1,7 @@
 # Life contains suffering; begin by accepting it.
 
 - **ID:** `life-is-suffering`
-- **Moral Rank:** 42.8 (overall rank 51; Emerging #9: ranked just below the top 42)
+- **Moral Rank:** 42.5 (overall rank 51; Emerging #9: ranked just below the top 42)
 - **Traditions (3):** Buddhism, Christianity, Judaism
 - **Quotes:** 4 (4 verified)
 - **Page:** https://42maxims.com/maxims/life-is-suffering/

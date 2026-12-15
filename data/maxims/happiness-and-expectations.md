@@ -1,9 +1,9 @@
 # Happiness is reality minus expectations.
 
 - **ID:** `happiness-and-expectations`
-- **Moral Rank:** 50.4 (overall rank 45; Emerging #3: ranked just below the top 42)
+- **Moral Rank:** 51.3 (overall rank 44; Emerging #2: ranked just below the top 42)
 - **Traditions (6):** Christianity, Judaism, Modern psychology & self-help, Popular / anonymous sayings, Rationalism, Stoicism, Taoism
-- **Quotes:** 7 (5 verified)
+- **Quotes:** 7 (6 verified)
 - **Page:** https://42maxims.com/maxims/happiness-and-expectations/
 - **AI spec:** [specs/happiness-and-expectations.md](../../specs/happiness-and-expectations.md)
 
@@ -61,9 +61,9 @@ Try this: tonight, think about one thing that disappointed you today. Ask what y
 
 > The desire for more positive experience is itself a negative experience. And, paradoxically, the acceptance of one’s negative experience is itself a positive experience.
 >
-> — Mark Manson, The Subtle Art of Not Giving a F*ck (2016), ch. 1 “Don’t Try”, p. 9; checked via Wikiquote, not the book. The same wording appears in book summaries and uploaded copies found via Internet Archive full-text search, but no authorised scan, preview or publisher excerpt was available · Modern psychology & self-help · Contemporary (1950 – today)
+> — Mark Manson, The Subtle Art of Not Giving a F*ck (HarperOne, 2016), ch. 1 "Don’t Try". Wording read in the author's own excerpt "The Feedback Loop From Hell" (markmanson.net, 24 August 2016), which presents it as an excerpt from the book; the book's page number was not checked · Modern psychology & self-help · Contemporary (1950 – today)
 
-- verification: **probable** · relation: partial · licence: unstated · [source](https://en.wikiquote.org/wiki/Mark_Manson) · id `q-7c669e0304`
+- verification: **verified** · relation: partial · licence: unstated · [source](https://markmanson.net/feedback-loop-from-hell) · id `q-7c669e0304`
 
 > Hope deferred maketh the heart sick: but when the desire cometh, it is a tree of life.
 >

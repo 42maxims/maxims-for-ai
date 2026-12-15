@@ -1,6 +1,6 @@
 # When you fall, get back up.
 
-`get-back-up` · Moral Rank 65.3 · **In The 42** (#27) · 5 traditions · [maxim page](https://42maxims.com/maxims/get-back-up/) · [evidence](../data/maxims/get-back-up.md) · [spec JSON](get-back-up.json)
+`get-back-up` · Moral Rank 64.8 · **In The 42** (#28) · 5 traditions · [maxim page](https://42maxims.com/maxims/get-back-up/) · [evidence](../data/maxims/get-back-up.md) · [spec JSON](get-back-up.json)
 
 **Applicability:** Partial (applies with adaptation)
 

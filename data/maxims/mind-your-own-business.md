@@ -1,7 +1,7 @@
 # Mind your own business.
 
 - **ID:** `mind-your-own-business`
-- **Moral Rank:** 46.4 (overall rank 49; Emerging #7: ranked just below the top 42)
+- **Moral Rank:** 46.0 (overall rank 49; Emerging #7: ranked just below the top 42)
 - **Traditions (5):** Christianity, Confucianism, Islam, Judaism, Stoicism
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/mind-your-own-business/

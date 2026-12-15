@@ -1,6 +1,6 @@
 # Defend the widow, the orphan and the poor.
 
-`defend-the-vulnerable` · Moral Rank 68.7 · **In The 42** (#24) · 6 traditions · [maxim page](https://42maxims.com/maxims/defend-the-vulnerable/) · [evidence](../data/maxims/defend-the-vulnerable.md) · [spec JSON](defend-the-vulnerable.json)
+`defend-the-vulnerable` · Moral Rank 68.1 · **In The 42** (#24) · 6 traditions · [maxim page](https://42maxims.com/maxims/defend-the-vulnerable/) · [evidence](../data/maxims/defend-the-vulnerable.md) · [spec JSON](defend-the-vulnerable.json)
 
 **Applicability:** Direct
 

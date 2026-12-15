@@ -1,7 +1,7 @@
 # Do your work wholeheartedly and with skill.
 
 - **ID:** `mastery`
-- **Moral Rank:** 66.4 (overall rank 26; #26 in The 42)
+- **Moral Rank:** 65.9 (overall rank 27; #27 in The 42)
 - **Traditions (6):** American statecraft, Christianity, Hinduism, Judaism, Modern psychology & self-help, Popular philosophy, Rationalism
 - **Quotes:** 8 (7 verified)
 - **Page:** https://42maxims.com/maxims/mastery/

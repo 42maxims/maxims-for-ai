@@ -1,6 +1,6 @@
 # Your thoughts shape your life.
 
-`thoughts-shape-life` · Moral Rank 64.5 · **In The 42** (#28) · 7 traditions · [maxim page](https://42maxims.com/maxims/thoughts-shape-life/) · [evidence](../data/maxims/thoughts-shape-life.md) · [spec JSON](thoughts-shape-life.json)
+`thoughts-shape-life` · Moral Rank 64.8 · **In The 42** (#29) · 7 traditions · [maxim page](https://42maxims.com/maxims/thoughts-shape-life/) · [evidence](../data/maxims/thoughts-shape-life.md) · [spec JSON](thoughts-shape-life.json)
 
 **Applicability:** Partial (applies with adaptation)
 

@@ -1,7 +1,7 @@
 # Honour your father and your mother.
 
 - **ID:** `honour-your-parents`
-- **Moral Rank:** 66.6 (overall rank 25; #25 in The 42)
+- **Moral Rank:** 66.1 (overall rank 26; #26 in The 42)
 - **Traditions (5):** Confucianism, Hinduism, Islam, Judaism, Yoruba tradition
 - **Quotes:** 7 (7 verified)
 - **Page:** https://42maxims.com/maxims/honour-your-parents/

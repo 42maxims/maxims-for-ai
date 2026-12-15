@@ -1,6 +1,6 @@
 # Look to your own faults before judging others.
 
-`examine-yourself-first` · Moral Rank 81.4 · **In The 42** (#11) · 6 traditions · [maxim page](https://42maxims.com/maxims/examine-yourself-first/) · [evidence](../data/maxims/examine-yourself-first.md) · [spec JSON](examine-yourself-first.json)
+`examine-yourself-first` · Moral Rank 80.8 · **In The 42** (#11) · 6 traditions · [maxim page](https://42maxims.com/maxims/examine-yourself-first/) · [evidence](../data/maxims/examine-yourself-first.md) · [spec JSON](examine-yourself-first.json)
 
 **Applicability:** Direct
 

@@ -1,6 +1,6 @@
 # Life contains suffering; begin by accepting it.
 
-`life-is-suffering` · Moral Rank 42.8 · Emerging (#9: ranked just below the top 42) · 3 traditions · [maxim page](https://42maxims.com/maxims/life-is-suffering/) · [evidence](../data/maxims/life-is-suffering.md) · [spec JSON](life-is-suffering.json)
+`life-is-suffering` · Moral Rank 42.5 · Emerging (#9: ranked just below the top 42) · 3 traditions · [maxim page](https://42maxims.com/maxims/life-is-suffering/) · [evidence](../data/maxims/life-is-suffering.md) · [spec JSON](life-is-suffering.json)
 
 **Applicability:** Limited direct applicability
 

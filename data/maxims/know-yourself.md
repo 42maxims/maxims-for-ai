@@ -1,7 +1,7 @@
 # Know yourself.
 
 - **ID:** `know-yourself`
-- **Moral Rank:** 47.1 (overall rank 48; Emerging #6: ranked just below the top 42)
+- **Moral Rank:** 46.7 (overall rank 48; Emerging #6: ranked just below the top 42)
 - **Traditions (5):** Christianity, Confucianism, Greek philosophy, Judaism, Taoism
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/know-yourself/

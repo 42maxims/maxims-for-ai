@@ -1,6 +1,6 @@
 # Keep it simple.
 
-`keep-it-simple` · Moral Rank 39.3 · Emerging (#11: ranked just below the top 42) · 4 traditions · [maxim page](https://42maxims.com/maxims/keep-it-simple/) · [evidence](../data/maxims/keep-it-simple.md) · [spec JSON](keep-it-simple.json)
+`keep-it-simple` · Moral Rank 39.0 · Emerging (#11: ranked just below the top 42) · 4 traditions · [maxim page](https://42maxims.com/maxims/keep-it-simple/) · [evidence](../data/maxims/keep-it-simple.md) · [spec JSON](keep-it-simple.json)
 
 **Applicability:** Direct
 

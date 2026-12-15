@@ -1,6 +1,6 @@
 # Pursue what is meaningful, not what is merely profitable.
 
-`pursue-meaning` · Moral Rank 69.4 · **In The 42** (#22) · 6 traditions · [maxim page](https://42maxims.com/maxims/pursue-meaning/) · [evidence](../data/maxims/pursue-meaning.md) · [spec JSON](pursue-meaning.json)
+`pursue-meaning` · Moral Rank 68.9 · **In The 42** (#22) · 6 traditions · [maxim page](https://42maxims.com/maxims/pursue-meaning/) · [evidence](../data/maxims/pursue-meaning.md) · [spec JSON](pursue-meaning.json)
 
 **Applicability:** Partial (applies with adaptation)
 

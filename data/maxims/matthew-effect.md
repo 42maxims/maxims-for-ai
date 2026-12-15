@@ -1,7 +1,7 @@
 # Advantage tends to compound: those who have, get more.
 
 - **ID:** `matthew-effect`
-- **Moral Rank:** 25.2 (overall rank 58; Emerging #16: ranked just below the top 42)
+- **Moral Rank:** 25.0 (overall rank 58; Emerging #16: ranked just below the top 42)
 - **Traditions (2):** Christianity, Taoism
 - **Quotes:** 3 (3 verified)
 - **Page:** https://42maxims.com/maxims/matthew-effect/

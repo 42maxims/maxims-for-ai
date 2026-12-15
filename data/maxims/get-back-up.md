@@ -1,7 +1,7 @@
 # When you fall, get back up.
 
 - **ID:** `get-back-up`
-- **Moral Rank:** 65.3 (overall rank 27; #27 in The 42)
+- **Moral Rank:** 64.8 (overall rank 28; #28 in The 42)
 - **Traditions (5):** Christianity, English poetry & literature, 19th-century German philosophy, Judaism, Yoruba tradition
 - **Quotes:** 6 (6 verified)
 - **Page:** https://42maxims.com/maxims/get-back-up/

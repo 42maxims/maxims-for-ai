@@ -1,7 +1,7 @@
 {
  "generator": "scripts/export_ai.py",
  "source_repo": "https://github.com/42maxims/42maxims.github.io",
- "source_commit": "74d69de644a300a326c653e21f2407f8bb6dff95",
+ "source_commit": "e83b60fc808756afe6720ebc5effd30a52bb27e5",
  "counts": {
   "maxims": 58,
   "the_42": 42,

@@ -1,6 +1,6 @@
 # Leave things better than you found them.
 
-`leave-it-better` · Moral Rank 63.7 · **In The 42** (#31) · 7 traditions · [maxim page](https://42maxims.com/maxims/leave-it-better/) · [evidence](../data/maxims/leave-it-better.md) · [spec JSON](leave-it-better.json)
+`leave-it-better` · Moral Rank 67.7 · **In The 42** (#25) · 7 traditions · [maxim page](https://42maxims.com/maxims/leave-it-better/) · [evidence](../data/maxims/leave-it-better.md) · [spec JSON](leave-it-better.json)
 
 **Applicability:** Direct
 

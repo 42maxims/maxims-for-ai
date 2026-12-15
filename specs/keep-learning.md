@@ -1,6 +1,6 @@
 # Keep learning, all your life.
 
-`keep-learning` · Moral Rank 57.5 · **In The 42** (#40) · 4 traditions · [maxim page](https://42maxims.com/maxims/keep-learning/) · [evidence](../data/maxims/keep-learning.md) · [spec JSON](keep-learning.json)
+`keep-learning` · Moral Rank 57.1 · **In The 42** (#40) · 4 traditions · [maxim page](https://42maxims.com/maxims/keep-learning/) · [evidence](../data/maxims/keep-learning.md) · [spec JSON](keep-learning.json)
 
 **Applicability:** Direct
 

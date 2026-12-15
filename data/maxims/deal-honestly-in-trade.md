@@ -1,7 +1,7 @@
 # Give full measure: deal honestly in trade.
 
 - **ID:** `deal-honestly-in-trade`
-- **Moral Rank:** 39.7 (overall rank 52; Emerging #10: ranked just below the top 42)
+- **Moral Rank:** 39.4 (overall rank 52; Emerging #10: ranked just below the top 42)
 - **Traditions (3):** Islam, Judaism, Taoism
 - **Quotes:** 4 (4 verified)
 - **Page:** https://42maxims.com/maxims/deal-honestly-in-trade/

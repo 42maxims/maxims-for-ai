@@ -1,7 +1,7 @@
 # Don't speak ill of people behind their backs.
 
 - **ID:** `dont-backbite`
-- **Moral Rank:** 69.3 (overall rank 23; #23 in The 42)
+- **Moral Rank:** 68.7 (overall rank 23; #23 in The 42)
 - **Traditions (7):** Ancient Egyptian wisdom literature, Buddhism, Confucianism, Islam, Judaism, Stoicism, Tamil ethics (Tirukkural)
 - **Quotes:** 9 (9 verified)
 - **Page:** https://42maxims.com/maxims/dont-backbite/

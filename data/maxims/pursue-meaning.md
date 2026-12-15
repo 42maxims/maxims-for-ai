@@ -1,7 +1,7 @@
 # Pursue what is meaningful, not what is merely profitable.
 
 - **ID:** `pursue-meaning`
-- **Moral Rank:** 69.4 (overall rank 22; #22 in The 42)
+- **Moral Rank:** 68.9 (overall rank 22; #22 in The 42)
 - **Traditions (6):** Christianity, Comparative mythology, English poetry & literature, 19th-century German philosophy, Judaism, Modern psychology & self-help, Western interpreters of Zen & Taoism
 - **Quotes:** 8 (7 verified)
 - **Page:** https://42maxims.com/maxims/pursue-meaning/
