@@ -21,11 +21,11 @@ One spec per maxim, in rank order. Each `.json` file is hand-written and validat
 | 15 | [Remember that you will die, and live well today.](remember-death.md) | yes | limited |  | 2 |
 | 16 | [Let your actions match your words.](actions-over-words.md) | yes | direct |  | 2 |
 | 17 | [Give thanks.](gratitude.md) | yes | partial |  | 2 |
-| 18 | [Everything passes; hold things lightly.](everything-passes.md) | yes | limited |  | 2 |
-| 19 | [Be present: the here and now is where life happens.](be-present.md) | yes | limited |  | 2 |
-| 20 | [Make time for stillness.](be-still.md) | yes | limited |  | 2 |
-| 21 | [Admit your mistakes and put them right.](own-your-mistakes.md) | yes | direct |  | 2 |
-| 22 | [Pursue what is meaningful, not what is merely profitable.](pursue-meaning.md) | yes | partial |  | 2 |
+| 18 | [Pursue what is meaningful, not what is merely profitable.](pursue-meaning.md) | yes | partial |  | 2 |
+| 19 | [Everything passes; hold things lightly.](everything-passes.md) | yes | limited |  | 2 |
+| 20 | [Be present: the here and now is where life happens.](be-present.md) | yes | limited |  | 2 |
+| 21 | [Make time for stillness.](be-still.md) | yes | limited |  | 2 |
+| 22 | [Admit your mistakes and put them right.](own-your-mistakes.md) | yes | direct |  | 2 |
 | 23 | [Don't speak ill of people behind their backs.](dont-backbite.md) | yes | direct | yes | 2 |
 | 24 | [Defend the widow, the orphan and the poor.](defend-the-vulnerable.md) | yes | direct | yes | 2 |
 | 25 | [Leave things better than you found them.](leave-it-better.md) | yes | direct |  | 2 |
@@ -36,20 +36,20 @@ One spec per maxim, in rank order. Each `.json` file is hand-written and validat
 | 30 | [Be patient; endure, and let things ripen.](patience.md) | yes | partial |  | 2 |
 | 31 | [Be humble; pride goes before a fall.](humility.md) | yes | direct |  | 2 |
 | 32 | [You reap what you sow.](you-reap-what-you-sow.md) | yes | partial |  | 2 |
-| 33 | [First, do no harm.](do-no-harm.md) | yes | direct | yes | 2 |
-| 34 | [Seek peace, and pursue it.](be-a-peacemaker.md) | yes | direct |  | 2 |
-| 35 | [Craving is the root of suffering.](desire-is-the-root-of-suffering.md) | yes | limited |  | 2 |
-| 36 | [Keep your promises; let your yes mean yes.](keep-your-word.md) | yes | direct | yes | 2 |
-| 37 | [Seek the middle way; avoid extremes.](moderation.md) | yes | direct |  | 2 |
-| 38 | [Listen more than you speak.](listen-first.md) | yes | direct |  | 2 |
-| 39 | [Find meaning in the struggle itself.](embrace-the-struggle.md) | yes | partial |  | 2 |
-| 40 | [Keep learning, all your life.](keep-learning.md) | yes | direct |  | 2 |
-| 41 | [Great things begin with small steps.](small-beginnings.md) | yes | partial |  | 2 |
-| 42 | [Do what is just, even when it costs you.](justice.md) | yes | direct | yes | 2 |
-| 43 | [Don't live in debt.](avoid-debt.md) |  | partial |  | 2 |
-| 44 | [Happiness is reality minus expectations.](happiness-and-expectations.md) |  | partial |  | 2 |
-| 45 | [Ability grows with effort; measure yourself against who you were yesterday.](growth-mindset.md) |  | partial |  | 2 |
-| 46 | [There is a time for everything; give your days a rhythm.](a-time-for-everything.md) |  | partial |  | 2 |
+| 33 | [Happiness is reality minus expectations.](happiness-and-expectations.md) | yes | partial |  | 2 |
+| 34 | [First, do no harm.](do-no-harm.md) | yes | direct | yes | 2 |
+| 35 | [Seek peace, and pursue it.](be-a-peacemaker.md) | yes | direct |  | 2 |
+| 36 | [Craving is the root of suffering.](desire-is-the-root-of-suffering.md) | yes | limited |  | 2 |
+| 37 | [Keep your promises; let your yes mean yes.](keep-your-word.md) | yes | direct | yes | 2 |
+| 38 | [Seek the middle way; avoid extremes.](moderation.md) | yes | direct |  | 2 |
+| 39 | [Listen more than you speak.](listen-first.md) | yes | direct |  | 2 |
+| 40 | [Find meaning in the struggle itself.](embrace-the-struggle.md) | yes | partial |  | 2 |
+| 41 | [Keep learning, all your life.](keep-learning.md) | yes | direct |  | 2 |
+| 42 | [Great things begin with small steps.](small-beginnings.md) | yes | partial |  | 2 |
+| 43 | [Do what is just, even when it costs you.](justice.md) |  | direct | yes | 2 |
+| 44 | [There is a time for everything; give your days a rhythm.](a-time-for-everything.md) |  | partial |  | 2 |
+| 45 | [Don't live in debt.](avoid-debt.md) |  | partial |  | 2 |
+| 46 | [Ability grows with effort; measure yourself against who you were yesterday.](growth-mindset.md) |  | partial |  | 2 |
 | 47 | [Be kind to animals.](be-kind-to-animals.md) |  | direct |  | 2 |
 | 48 | [Know yourself.](know-yourself.md) |  | partial |  | 2 |
 | 49 | [Mind your own business.](mind-your-own-business.md) |  | direct |  | 2 |

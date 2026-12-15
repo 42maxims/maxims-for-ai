@@ -1,7 +1,7 @@
 # Seek peace, and pursue it.
 
 - **ID:** `be-a-peacemaker`
-- **Moral Rank:** 61.0 (overall rank 34; #34 in The 42)
+- **Moral Rank:** 61.0 (overall rank 35; #35 in The 42)
 - **Traditions (6):** Buddhism, Christianity, Islam, Early Japanese thought (Shōtoku), Judaism, Taoism
 - **Quotes:** 7 (7 verified)
 - **Page:** https://42maxims.com/maxims/be-a-peacemaker/

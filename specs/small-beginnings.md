@@ -1,6 +1,6 @@
 # Great things begin with small steps.
 
-`small-beginnings` · Moral Rank 54.1 · **In The 42** (#41) · 4 traditions · [maxim page](https://42maxims.com/maxims/small-beginnings/) · [evidence](../data/maxims/small-beginnings.md) · [spec JSON](small-beginnings.json)
+`small-beginnings` · Moral Rank 54.1 · **In The 42** (#42) · 4 traditions · [maxim page](https://42maxims.com/maxims/small-beginnings/) · [evidence](../data/maxims/small-beginnings.md) · [spec JSON](small-beginnings.json)
 
 **Applicability:** Partial (applies with adaptation)
 

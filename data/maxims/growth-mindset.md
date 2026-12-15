@@ -1,7 +1,7 @@
 # Ability grows with effort; measure yourself against who you were yesterday.
 
 - **ID:** `growth-mindset`
-- **Moral Rank:** 50.7 (overall rank 45; Emerging #3: ranked just below the top 42)
+- **Moral Rank:** 50.7 (overall rank 46; Emerging #4: ranked just below the top 42)
 - **Traditions (4):** Buddhism, Christianity, Confucianism, Modern psychology & self-help
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/growth-mindset/

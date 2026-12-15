@@ -79,9 +79,9 @@ Try this: tonight, notice one thought that has been repeating itself, and ask wh
 
 > There are two wolves inside you — one good, one bad. Which one wins? The one you feed.
 >
-> — Anonymous / popular saying (often misattributed to Cherokee tradition), Popular 'two wolves' internet form; often credited to Cherokee tradition, but that attribution is not supported. The print ancestor is Billy Graham's 1978 two-dogs parable (also on this maxim). Wolves framing origin not established; see https://en.wikipedia.org/wiki/Two_Wolves · Popular / anonymous sayings · Contemporary (1950 – today)
+> — Anonymous / popular saying (often misattributed to Cherokee tradition), Popular ‘two wolves’ internet form, often credited to Cherokee tradition, but that attribution is not supported: the saying is not Cherokee. The earliest print found is a 1962 Christian newspaper column, “Feeding Our Souls” by William J. Turner Jr. (The Daily Republican, Monongahela, PA, 16 November 1962, p. 9), which tells the story with dogs, as do later sermon versions including Billy Graham’s 1978 two-dogs parable (also on this maxim). See Wikipedia’s “Two Wolves” article · Popular / anonymous sayings · Contemporary (1950 – today)
 
-- verification: **unverified** · relation: similar · licence: unstated · [source](https://en.wikipedia.org/wiki/Two_Wolves) · id `q-a7faf0ca88`
+- verification: **misattributed** · relation: similar · licence: unstated · [source](https://en.wikipedia.org/wiki/Two_Wolves) · id `q-a7faf0ca88`
 
 > There are more things, Lucilius, likely to frighten us than there are to crush us; we suffer more often in imagination than in reality.
 >

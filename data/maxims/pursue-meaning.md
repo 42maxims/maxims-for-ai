@@ -1,8 +1,8 @@
 # Pursue what is meaningful, not what is merely profitable.
 
 - **ID:** `pursue-meaning`
-- **Moral Rank:** 68.9 (overall rank 22; #22 in The 42)
-- **Traditions (6):** Christianity, Comparative mythology, English poetry & literature, 19th-century German philosophy, Judaism, Modern psychology & self-help, Western interpreters of Zen & Taoism
+- **Moral Rank:** 72.6 (overall rank 18; #18 in The 42)
+- **Traditions (7):** Christianity, Comparative mythology, English poetry & literature, 19th-century German philosophy, Judaism, Modern psychology & self-help, Western interpreters of Zen & Taoism
 - **Quotes:** 8 (7 verified)
 - **Page:** https://42maxims.com/maxims/pursue-meaning/
 - **AI spec:** [specs/pursue-meaning.md](../../specs/pursue-meaning.md)
@@ -35,11 +35,11 @@ Try this: write down one thing you do that you would still want to do even if no
 
 - verification: **verified** · relation: expresses · licence: unstated · [source](https://books.google.com/books/about/12_Rules_for_Life.html?id=sxVHDwAAQBAJ) · id `q-96c1758f5d`
 
-> Do what you love and the money will follow; if you say that getting the money is the most important thing, you will spend your life completely wasting your time.
+> When we finally got down to something, which the individual says he really wants to do, I will say to him, you do that and forget the money, because, if you say that getting the money is the most important thing, you will spend your life completely wasting your time. You’ll be doing things you don’t like doing in order to go on living, that is to go on doing things you don’t like doing — which is stupid!
 >
-> — Alan Watts (popular attribution), Popular paraphrase of the 'What if money was no object?' talk; exact wording not traced. The second clause is widely quoted from the talk in books (seen via Internet Archive full-text search) but no transcript or recording was checked; "Do what you love, the money will follow" is not his phrase (it is the title of a 1987 book by Marsha Sinetar) · Western interpreters of Zen & Taoism · Contemporary (1950 – today)
+> — Alan Watts, Lecture (c. 1969), “What If Money Was No Object?”, as transcribed on WIST. A fan transcription, not an authorised transcript; “Do what you love, the money will follow” is not his phrase (it is the title of a 1987 book by Marsha Sinetar) · Western interpreters of Zen & Taoism · Contemporary (1950 – today)
 
-- verification: **unverified** · relation: similar · licence: unstated · id `q-72f063c12d`
+- verification: **probable** · relation: similar · licence: unstated · [source](https://wist.info/watts-alan/85850/) · id `q-87ac48d60a`
 
 > For what is a man profited, if he shall gain the whole world, and lose his own soul?
 >

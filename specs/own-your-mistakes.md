@@ -1,6 +1,6 @@
 # Admit your mistakes and put them right.
 
-`own-your-mistakes` · Moral Rank 69.7 · **In The 42** (#21) · 6 traditions · [maxim page](https://42maxims.com/maxims/own-your-mistakes/) · [evidence](../data/maxims/own-your-mistakes.md) · [spec JSON](own-your-mistakes.json)
+`own-your-mistakes` · Moral Rank 69.7 · **In The 42** (#22) · 6 traditions · [maxim page](https://42maxims.com/maxims/own-your-mistakes/) · [evidence](../data/maxims/own-your-mistakes.md) · [spec JSON](own-your-mistakes.json)
 
 **Applicability:** Direct
 

@@ -1,6 +1,6 @@
 # Do what is just, even when it costs you.
 
-`justice` · Moral Rank 53.6 · **In The 42** (#42) · 4 traditions · [maxim page](https://42maxims.com/maxims/justice/) · [evidence](../data/maxims/justice.md) · [spec JSON](justice.json)
+`justice` · Moral Rank 53.6 · Emerging (#1: ranked just below the top 42) · 4 traditions · [maxim page](https://42maxims.com/maxims/justice/) · [evidence](../data/maxims/justice.md) · [spec JSON](justice.json)
 
 **Applicability:** Direct
 

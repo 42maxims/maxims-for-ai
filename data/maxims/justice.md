@@ -1,7 +1,7 @@
 # Do what is just, even when it costs you.
 
 - **ID:** `justice`
-- **Moral Rank:** 53.6 (overall rank 42; #42 in The 42)
+- **Moral Rank:** 53.6 (overall rank 43; Emerging #1: ranked just below the top 42)
 - **Traditions (4):** Greek philosophy, Islam, Judaism, Stoicism
 - **Quotes:** 6 (6 verified)
 - **Page:** https://42maxims.com/maxims/justice/

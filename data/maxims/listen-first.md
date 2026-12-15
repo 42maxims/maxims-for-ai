@@ -1,7 +1,7 @@
 # Listen more than you speak.
 
 - **ID:** `listen-first`
-- **Moral Rank:** 59.2 (overall rank 38; #38 in The 42)
+- **Moral Rank:** 59.2 (overall rank 39; #39 in The 42)
 - **Traditions (4):** Christianity, Judaism, Modern psychology & self-help, Stoicism
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/listen-first/

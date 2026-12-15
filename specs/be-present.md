@@ -1,6 +1,6 @@
 # Be present: the here and now is where life happens.
 
-`be-present` · Moral Rank 70.4 · **In The 42** (#19) · 6 traditions · [maxim page](https://42maxims.com/maxims/be-present/) · [evidence](../data/maxims/be-present.md) · [spec JSON](be-present.json)
+`be-present` · Moral Rank 70.4 · **In The 42** (#20) · 6 traditions · [maxim page](https://42maxims.com/maxims/be-present/) · [evidence](../data/maxims/be-present.md) · [spec JSON](be-present.json)
 
 **Applicability:** Limited direct applicability
 

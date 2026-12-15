@@ -1,6 +1,6 @@
 # Don't live in debt.
 
-`avoid-debt` · Moral Rank 53.0 · Emerging (#1: ranked just below the top 42) · 5 traditions · [maxim page](https://42maxims.com/maxims/avoid-debt/) · [evidence](../data/maxims/avoid-debt.md) · [spec JSON](avoid-debt.json)
+`avoid-debt` · Moral Rank 53.0 · Emerging (#3: ranked just below the top 42) · 5 traditions · [maxim page](https://42maxims.com/maxims/avoid-debt/) · [evidence](../data/maxims/avoid-debt.md) · [spec JSON](avoid-debt.json)
 
 **Applicability:** Partial (applies with adaptation)
 

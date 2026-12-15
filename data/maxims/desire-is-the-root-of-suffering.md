@@ -1,7 +1,7 @@
 # Craving is the root of suffering.
 
 - **ID:** `desire-is-the-root-of-suffering`
-- **Moral Rank:** 60.9 (overall rank 35; #35 in The 42)
+- **Moral Rank:** 60.9 (overall rank 36; #36 in The 42)
 - **Traditions (5):** Ancient Egyptian wisdom literature, Buddhism, Christianity, Hinduism, Modern psychology & self-help
 - **Quotes:** 7 (7 verified)
 - **Page:** https://42maxims.com/maxims/desire-is-the-root-of-suffering/

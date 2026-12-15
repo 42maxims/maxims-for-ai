@@ -1,7 +1,7 @@
 # Great things begin with small steps.
 
 - **ID:** `small-beginnings`
-- **Moral Rank:** 54.1 (overall rank 41; #41 in The 42)
+- **Moral Rank:** 54.1 (overall rank 42; #42 in The 42)
 - **Traditions (4):** Christianity, Judaism, Taoism, Yoruba tradition
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/small-beginnings/
