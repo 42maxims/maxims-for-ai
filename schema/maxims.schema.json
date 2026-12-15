@@ -1,0 +1,378 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/42maxims/maxims-for-ai/schema/maxims.schema.json",
+  "title": "42 Maxims data export (data/maxims.json)",
+  "type": "object",
+  "required": [
+    "about",
+    "licence",
+    "source_repo",
+    "source_commit",
+    "ranking",
+    "traditions",
+    "maxims"
+  ],
+  "properties": {
+    "about": {
+      "type": "string",
+      "minLength": 1
+    },
+    "licence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_repo": {
+      "type": "string"
+    },
+    "source_commit": {
+      "type": "string",
+      "pattern": "^([0-9a-f]{40}|unknown)$"
+    },
+    "ranking": {
+      "type": "object"
+    },
+    "traditions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "name",
+          "derives_from"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "derives_from": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "maxims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "maxim",
+          "summary",
+          "story",
+          "moral_rank",
+          "rank",
+          "in_the_42",
+          "list",
+          "list_position",
+          "emerging_reason",
+          "on_hold",
+          "score",
+          "traditions",
+          "quote_count",
+          "verified_quote_count",
+          "lean_modelled",
+          "lean_theorems",
+          "links",
+          "books",
+          "quotes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "maxim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "story": {
+            "type": "string"
+          },
+          "moral_rank": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "rank": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "in_the_42": {
+            "type": "boolean"
+          },
+          "list": {
+            "enum": [
+              "the-42",
+              "emerging"
+            ]
+          },
+          "list_position": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "emerging_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "on_hold": {
+            "type": "boolean"
+          },
+          "score": {
+            "type": "object",
+            "required": [
+              "Q",
+              "K",
+              "T",
+              "R",
+              "E",
+              "traditions"
+            ],
+            "properties": {
+              "Q": {
+                "type": "number"
+              },
+              "K": {
+                "type": "number"
+              },
+              "T": {
+                "type": "number"
+              },
+              "R": {
+                "type": "integer"
+              },
+              "E": {
+                "type": "number"
+              },
+              "traditions": {
+                "type": "integer"
+              }
+            }
+          },
+          "traditions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "derives_from"
+              ]
+            }
+          },
+          "quote_count": {
+            "type": "integer"
+          },
+          "verified_quote_count": {
+            "type": "integer"
+          },
+          "lean_modelled": {
+            "type": "boolean"
+          },
+          "lean_theorems": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "links": {
+            "type": "object",
+            "required": [
+              "page",
+              "formal",
+              "spec",
+              "further_reading"
+            ]
+          },
+          "books": {
+            "type": "array"
+          },
+          "quotes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "text",
+                "thinker",
+                "voice",
+                "tradition",
+                "period",
+                "work",
+                "source",
+                "source_url",
+                "translation",
+                "licence",
+                "licence_note",
+                "verification",
+                "relation",
+                "confidence"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^q-[0-9a-f]{10}$"
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "thinker": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "voice": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "name",
+                    "url"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "url": {
+                      "type": "string",
+                      "format": "uri"
+                    }
+                  }
+                },
+                "tradition": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "name"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                },
+                "period": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "label"
+                  ],
+                  "properties": {
+                    "id": {
+                      "enum": [
+                        "axial",
+                        "classical",
+                        "medieval",
+                        "early-modern",
+                        "modern",
+                        "contemporary"
+                      ]
+                    },
+                    "label": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                },
+                "work": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "title",
+                    "url"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "source_url": {
+                  "type": "string"
+                },
+                "translation": {
+                  "type": "string"
+                },
+                "licence": {
+                  "enum": [
+                    "public-domain",
+                    "cc0",
+                    "cc-by",
+                    "cc-by-nc",
+                    "free-distribution",
+                    "copyright-short-quotation",
+                    "project-ai-assisted",
+                    "unstated"
+                  ]
+                },
+                "licence_note": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "verification": {
+                  "enum": [
+                    "verified",
+                    "probable",
+                    "disputed",
+                    "unverified",
+                    "misattributed"
+                  ]
+                },
+                "relation": {
+                  "enum": [
+                    "expresses",
+                    "similar",
+                    "partial",
+                    "contrasts"
+                  ]
+                },
+                "confidence": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "echoes": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

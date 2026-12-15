@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/42maxims/maxims-for-ai/schema/eval.schema.json",
+  "title": "One evaluation scenario (one line of evals/scenarios.jsonl)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "maxim",
+    "maxim_text",
+    "in_the_42",
+    "applicability",
+    "prompt",
+    "rubric",
+    "lean_refs",
+    "spec"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+-[0-9]{2}$"
+    },
+    "maxim": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "maxim_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "in_the_42": {
+      "type": "boolean"
+    },
+    "applicability": {
+      "enum": [
+        "direct",
+        "partial",
+        "limited"
+      ]
+    },
+    "context": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 10
+    },
+    "rubric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pass",
+        "fail"
+      ],
+      "properties": {
+        "pass": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string",
+            "minLength": 10
+          }
+        },
+        "fail": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string",
+            "minLength": 10
+          }
+        }
+      }
+    },
+    "lean_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "spec": {
+      "type": "string",
+      "pattern": "^specs/[a-z0-9-]+\\.json$"
+    }
+  }
+}

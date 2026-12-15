@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data or benchmark, please cite it as below, and link the maxim pages on 42maxims.com when quoting."
+title: "maxims-for-ai: an open, evidence-based moral knowledge base and benchmark for AI builders"
+type: dataset
+authors:
+  - name: "42 Maxims contributors"
+abstract: "Rules for life that many world traditions arrived at independently, with exact sourced quotes, a convergence-based ranking (Moral Rank), Lean 4 proofs about the ranking and a small deontic model, AI behaviour specs for each maxim and evaluation scenarios. It collects human convergence and formalises structure; it does not prove any maxim morally correct."
+license: CC-BY-SA-4.0
+repository-code: "https://github.com/42maxims/maxims-for-ai"
+url: "https://42maxims.com"
+keywords:
+  - ethics
+  - moral philosophy
+  - world traditions
+  - AI alignment
+  - evaluation benchmark
+  - Lean 4
+  - dataset
+version: "0.1.0"
+date-released: "2026-12-15"

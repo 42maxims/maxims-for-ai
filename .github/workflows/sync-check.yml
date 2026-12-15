@@ -1,0 +1,29 @@
+name: sync-check
+# Weekly: is data/ still in step with the site repo's master? Read-only; needs no token or secret.
+# If it fails, regenerate by hand (see README, "Single source of truth") and open a PR.
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Export from site master and compare
+        run: |
+          SHA=$(python -c "import json;print(json.load(open('data/export.json'))['source_commit'])")
+          git clone --quiet --depth 1 https://github.com/42maxims/42maxims.github.io /tmp/site
+          echo "Recorded: $SHA  Site master: $(git -C /tmp/site rev-parse HEAD)"
+          # Keep the recorded commit so only real data changes count.
+          python /tmp/site/scripts/export_ai.py --out . --commit "$SHA"
+          if [ -n "$(git status --porcelain -- data lean/theorems.json)" ]; then
+            git diff --stat
+            echo "::error::The site's data has changed since $SHA. Regenerate: python3 <site>/scripts/export_ai.py --out <this repo>, then render, check and open a PR."
+            exit 1
+          fi
+          echo "In sync with site master."

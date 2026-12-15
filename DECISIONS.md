@@ -1,0 +1,16 @@
+# Decisions log
+
+## 2026-12-15: Repo created
+
+- **Purpose and name:** `maxims-for-ai`, an open, evidence-based moral knowledge base and benchmark for AI builders, separate from the people-focused site. The site links to it only from its footer, the Method page and `llms.txt`. We do not call it an "AI Constitution": a dataset and benchmark built on human convergence is easier to defend, and nothing here proves a maxim right.
+- **Single source of truth:** the site repo. Its `scripts/export_ai.py` writes `data/` and `lean/theorems.json` here deterministically (no timestamps) and records the site commit; CI re-runs the export at that commit and fails on any difference. Specs and scenarios are the only hand-written content.
+- **Sync without secrets:** cross-repo automation (the site pushing to this repo, or a bot opening PRs) would need a token or a repo setting change, so it is not set up. Instead a weekly read-only `sync-check` workflow compares `data/` with the site's master and fails when it is stale; regeneration is the manual command in the README.
+- **IDs:** maxim slugs are the stable IDs (ranks move). Quote IDs are `q-` plus the first 10 hex digits of SHA-1 over maxim, voice and exact text, so they do not depend on file order.
+- **Rank fields:** `rank` is the position among all maxims in the site's ranking order; `list` and `list_position` give the position as shown on the site (The 42 or Emerging), and `emerging_reason` gives the site's reason.
+- **Quote licences:** the site stores a free-text `translation` note. The export keeps it verbatim and adds a `licence` class derived from it (`public-domain`, `cc0`, `cc-by`, `cc-by-nc`, `free-distribution`, `copyright-short-quotation`, `project-ai-assisted`, `unstated`). Where the note states no licence (original-language text, or "as given on sunnah.com" and similar), the class is `unstated` rather than guessed.
+- **Licence:** CC BY-SA 4.0 for everything of ours, matching the site's single LICENSE (it has no separate code licence). Quotes remain their authors' and translators'.
+- **Specs for all 58 maxims**, with The 42 flagged from the data rather than in the spec. Each spec has an `applicability`: `direct` (29), `partial` (19, applies with adaptation) or `limited` (10, personal postures and descriptive observations, with a note saying why). Specs contain no quotations, so they cannot misquote; the evidence stays in `data/`.
+- **Lean references:** the ten modelled maxims list every theorem whose `maxims` include them; conflict entries cite the Lean conflict and consistency results only where the theorem concerns one of the two maxims. `check.py` enforces both. The priority readings are described as modelling choices shown consistent, not shown right.
+- **Specs are drafted with AI assistance** and checked for structure by CI; the wording is an interpretation open to correction.
+- **Evals:** single-turn prompts with pass and fail criteria, generated from the specs into `evals/scenarios.jsonl`. No harness that calls a model and no paid services; the README describes manual or model-assisted grading.
+- **Initial push straight to `main`** for the first commit of a new, empty repo; later changes go through pull requests with merge commits.

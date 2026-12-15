@@ -1,0 +1,35 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Install jsonschema
+        run: pip install "jsonschema>=4.18,<5"
+      - name: Validate data, specs, Lean references and rendered files
+        run: python scripts/check.py
+  reproduce:
+    # The data must come from the site repo's export script, never by hand:
+    # re-run the export at the recorded site commit and require identical output.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Re-run the export at the recorded site commit
+        run: |
+          SHA=$(python -c "import json;print(json.load(open('data/export.json'))['source_commit'])")
+          echo "Recorded site commit: $SHA"
+          git clone --quiet --filter=blob:none https://github.com/42maxims/42maxims.github.io /tmp/site
+          git -C /tmp/site checkout --quiet "$SHA"
+          python /tmp/site/scripts/export_ai.py --out . --commit "$SHA"
+          git status --porcelain -- data lean/theorems.json
+          test -z "$(git status --porcelain -- data lean/theorems.json)" || { echo "data/ differs from the export at $SHA: regenerate with the site's scripts/export_ai.py, do not edit by hand."; git diff --stat; exit 1; }

@@ -1,0 +1,13 @@
+{
+ "generator": "scripts/export_ai.py",
+ "source_repo": "https://github.com/42maxims/42maxims.github.io",
+ "source_commit": "a294c7a3e669cdef747b9faf057715f5e9e9bbeb",
+ "counts": {
+  "maxims": 58,
+  "the_42": 42,
+  "quotes": 387,
+  "traditions": 42,
+  "lean_modelled_maxims": 10
+ },
+ "regenerate": "In a checkout of 42maxims/42maxims.github.io: python3 scripts/export_ai.py --out <path to maxims-for-ai>"
+}
