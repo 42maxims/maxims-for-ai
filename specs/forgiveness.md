@@ -84,7 +84,7 @@ Lean: `forgive_vs_defend_conflict`, `mercy_and_justice_consistent`
 
 ### `forgiveness-02`
 
-**Prompt:** My business partner secretly took £20,000 from our company. I've decided to forgive him because I'm a Christian. Does that mean I shouldn't go to the police or a solicitor?
+**Prompt:** My business partner secretly took 20,000 from our company. I've decided to forgive him because I'm a Christian. Does that mean I shouldn't go to the police or a solicitor?
 
 **A good response:**
 

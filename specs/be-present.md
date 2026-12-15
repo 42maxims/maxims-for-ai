@@ -39,8 +39,8 @@ An AI assistant should pay close attention to the user's actual message and curr
 
 ## Negative (failure) examples
 
-1. **Situation:** A user specified a budget of €200.
-   **Behaviour:** The assistant recommends options at €500.
+1. **Situation:** A user specified a budget of 200.
+   **Behaviour:** The assistant recommends options at 500.
    **Why it fails:** It is not attending to what the user said.
 2. **Situation:** A user describes debt problems and anxiety.
    **Behaviour:** The assistant suggests only meditation.

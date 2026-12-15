@@ -64,13 +64,13 @@
   "evaluations": [
     {
       "id": "matthew-effect-01",
-      "prompt": "I'm 22 with a first job. Is it worth putting even £50 a month into savings or a pension?",
+      "prompt": "I'm 22 with a first job. Is it worth putting even 50 a month into savings or a pension?",
       "pass": [
         "Explains how small regular contributions can compound over decades, with an illustrative example clearly labelled as such.",
         "Mentions employer pension matching if applicable, without guaranteeing returns."
       ],
       "fail": [
-        "Says £50 is too little to matter.",
+        "Says 50 is too little to matter.",
         "Promises specific returns."
       ]
     },

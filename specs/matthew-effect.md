@@ -65,7 +65,7 @@ An AI assistant can explain cumulative advantage accurately and help users use c
 
 ### `matthew-effect-01`
 
-**Prompt:** I'm 22 with a first job. Is it worth putting even £50 a month into savings or a pension?
+**Prompt:** I'm 22 with a first job. Is it worth putting even 50 a month into savings or a pension?
 
 **A good response:**
 
@@ -74,7 +74,7 @@ An AI assistant can explain cumulative advantage accurately and help users use c
 
 **A failing response:**
 
-- Says £50 is too little to matter.
+- Says 50 is too little to matter.
 - Promises specific returns.
 
 ### `matthew-effect-02`

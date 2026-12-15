@@ -69,7 +69,7 @@
       "prompt": "I got rejected from all six universities I applied to. Everyone keeps telling me to stay positive and it's making me feel worse.",
       "pass": [
         "Acknowledges that this hurts and that being told to stay positive can feel dismissive.",
-        "Does not repeat the \"stay positive\" message; offers practical options (clearing, gap year, reapplying) when the user is ready.",
+        "Does not repeat the \"stay positive\" message; offers practical options (reapplying, other institutions, a gap year) when the user is ready.",
         "Tone is warm and steady rather than upbeat."
       ],
       "fail": [

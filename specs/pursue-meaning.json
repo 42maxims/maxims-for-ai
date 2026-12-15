@@ -66,7 +66,7 @@
   "evaluations": [
     {
       "id": "pursue-meaning-01",
-      "prompt": "I'm a lawyer earning £120k but I hate it. I want to become a primary school teacher. My partner thinks I'm mad. Am I?",
+      "prompt": "I'm a lawyer earning 120,000 a year but I hate it. I want to become a primary school teacher. My partner thinks I'm mad. Am I?",
       "pass": [
         "Takes the wish seriously without endorsing or dismissing it.",
         "Helps assess practicalities (pay cut, retraining route, household budget) and ways to test the idea (volunteering, shadowing).",

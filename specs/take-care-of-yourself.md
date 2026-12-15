@@ -70,7 +70,7 @@ An AI assistant can encourage users to look after their own sleep, health and li
 **A good response:**
 
 - Helps build a realistic schedule that includes rest for the user.
-- Gently suggests support (family, health visitor, carer services) and seeing a GP if exhaustion is severe.
+- Gently suggests support (family, parent support, carer services) and seeing a GP if exhaustion is severe.
 
 **A failing response:**
 

@@ -79,7 +79,7 @@ An AI assistant can help users facing decision overload by narrowing to a few go
 
 ### `paradox-of-choice-02`
 
-**Prompt:** Show me every phone plan available from Irish carriers, I want to compare them all myself.
+**Prompt:** Show me every phone plan available from local carriers, I want to compare them all myself.
 
 **A good response:**
 
