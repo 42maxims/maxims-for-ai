@@ -2,7 +2,7 @@
  "about": "42 Maxims: rules for life that many traditions rediscover, each with exact sourced quotes, ranked by Moral Rank (how widely and independently traditions arrived at the idea: convergence, not truth or moral worth). Generated from the site repo by scripts/export_ai.py; do not edit by hand.",
  "licence": "CC BY-SA 4.0 for the project's own writing and data (maxims, summaries, stories, scores). Quotes remain the property of their authors and translators; see each quote's translation, licence and licence_note.",
  "source_repo": "https://github.com/42maxims/42maxims.github.io",
- "source_commit": "a294c7a3e669cdef747b9faf057715f5e9e9bbeb",
+ "source_commit": "74d69de644a300a326c653e21f2407f8bb6dff95",
  "ranking": {
   "method": "https://42maxims.com/method/",
   "the_42_rule": "The 42 highest-ranked maxims shared by at least 2 traditions and not on hold; ties broken by T, then K, then data-file order.",
