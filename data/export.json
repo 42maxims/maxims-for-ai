@@ -1,11 +1,11 @@
 {
  "generator": "scripts/export_ai.py",
  "source_repo": "https://github.com/42maxims/42maxims.github.io",
- "source_commit": "c8fcd4686353d9a317730d13c100c85327e9a7bc",
+ "source_commit": "917e93508265dc7cf2bd0cd65a84dc727c437b30",
  "counts": {
   "maxims": 58,
   "the_42": 42,
-  "quotes": 387,
+  "quotes": 390,
   "traditions": 42,
   "lean_modelled_maxims": 10
  },

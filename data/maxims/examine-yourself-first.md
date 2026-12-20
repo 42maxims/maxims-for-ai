@@ -1,7 +1,7 @@
 # Look to your own faults before judging others.
 
 - **ID:** `examine-yourself-first`
-- **Moral Rank:** 80.8 (overall rank 11; #11 in The 42)
+- **Moral Rank:** 80.8 (overall rank 12; #12 in The 42)
 - **Traditions (6):** Bahá’í Faith, Buddhism, Christianity, Confucianism, Russian literature & thought, Stoicism
 - **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/examine-yourself-first/

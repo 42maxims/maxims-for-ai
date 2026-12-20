@@ -1,7 +1,7 @@
 # Do what is right, even when you are afraid.
 
 - **ID:** `courage`
-- **Moral Rank:** 81.8 (overall rank 10; #10 in The 42)
+- **Moral Rank:** 81.8 (overall rank 11; #11 in The 42)
 - **Traditions (7):** Christianity, Comparative mythology, Confucianism, Dakota (Sioux) tradition, Greek philosophy, Judaism, Modern psychology & self-help
 - **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/courage/

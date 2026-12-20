@@ -1,9 +1,9 @@
 # Treat yourself like someone you are responsible for helping.
 
 - **ID:** `take-care-of-yourself`
-- **Moral Rank:** 35.6 (overall rank 55; Emerging #13: ranked just below the top 42)
-- **Traditions (3):** Buddhism, Christianity, Modern psychology & self-help
-- **Quotes:** 3 (3 verified)
+- **Moral Rank:** 42.2 (overall rank 52; Emerging #10: ranked just below the top 42)
+- **Traditions (4):** Buddhism, Christianity, Greek philosophy, Modern psychology & self-help
+- **Quotes:** 4 (4 verified)
 - **Page:** https://42maxims.com/maxims/take-care-of-yourself/
 - **AI spec:** [specs/take-care-of-yourself.md](../../specs/take-care-of-yourself.md)
 
@@ -46,6 +46,12 @@ Try this: think of one thing you would insist on for a friend in your situation,
 > — Paul the Apostle, Ephesians 5:29 (KJV); said of husbands, who are to love their wives as their own bodies · Christianity · Classical (200 BCE – 600 CE)
 
 - verification: **verified** · relation: partial · licence: public-domain · translation: King James Version (public domain) · [source](https://www.biblegateway.com/passage/?search=Ephesians+5%3A29&version=KJV) · id `q-6ba86cec21`
+
+> But above all things respect thyself.
+>
+> — Pythagoras (attributed), Golden Verses of Pythagoras, verse 12, in The Golden Verses of Pythagoras and Other Pythagorean Fragments, selected and arranged by Florence M. Firth (1904); a Pythagorean text traditionally attributed to Pythagoras · Greek philosophy · Ancient (before 200 BCE)
+
+- verification: **verified** · relation: similar · licence: public-domain · translation: public-domain translation (Firth collection, 1904) · [source](https://archive.sacred-texts.com/cla/gvp/gvp03.htm) · id `q-a9f19b74d9`
 
 ---
 Generated from [42maxims/42maxims.github.io](https://github.com/42maxims/42maxims.github.io) by `scripts/export_ai.py`; do not edit by hand. Project text CC BY-SA 4.0; quotes remain the property of their authors and translators.

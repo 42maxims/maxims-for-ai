@@ -1,6 +1,6 @@
 # Speak kindly, or keep silent.
 
-`guard-your-tongue` · Moral Rank 89.2 · **In The 42** (#6) · 8 traditions · [maxim page](https://42maxims.com/maxims/guard-your-tongue/) · [evidence](../data/maxims/guard-your-tongue.md) · [spec JSON](guard-your-tongue.json)
+`guard-your-tongue` · Moral Rank 89.2 · **In The 42** (#7) · 8 traditions · [maxim page](https://42maxims.com/maxims/guard-your-tongue/) · [evidence](../data/maxims/guard-your-tongue.md) · [spec JSON](guard-your-tongue.json)
 
 **Applicability:** Direct
 

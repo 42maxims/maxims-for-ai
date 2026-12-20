@@ -1,9 +1,9 @@
 # Give freely; generosity enriches the giver.
 
 - **ID:** `generosity`
-- **Moral Rank:** 82.8 (overall rank 9; #9 in The 42)
-- **Traditions (7):** Ancient Egyptian wisdom literature, Buddhism, Christianity, Dakota (Sioux) tradition, Islam, Judaism, Taoism
-- **Quotes:** 7 (7 verified)
+- **Moral Rank:** 94.6 (overall rank 3; #3 in The 42)
+- **Traditions (8):** Ancient Egyptian wisdom literature, Buddhism, Christianity, Dakota (Sioux) tradition, Enlightenment thought, Islam, Judaism, Taoism
+- **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/generosity/
 - **AI spec:** [specs/generosity.md](../../specs/generosity.md)
 
@@ -72,6 +72,12 @@ Try this today: give something away that costs you a little. It might be a few m
 > — Ohiyesa (Charles A. Eastman), The Soul of the Indian (1911), ch. IV (Barbarism and the Moral Code) · Dakota (Sioux) tradition · Modern (1800 – 1950)
 
 - verification: **verified** · relation: similar · licence: unstated · translation: written in English by the author · [source](https://www.gutenberg.org/ebooks/340) · id `q-9793a815d4`
+
+> When you’re good to others, you are best to yourself.
+>
+> — Benjamin Franklin (as Poor Richard), Poor Richard Improved, 1748; a saying printed under Poor Richard's name; checked on Founders Online (read via its Internet Archive copy) · Enlightenment thought · Early modern (1500 – 1800)
+
+- verification: **verified** · relation: similar · licence: public-domain · translation: public domain · [source](https://founders.archives.gov/documents/Franklin/01-03-02-0103) · id `q-c8b4b1bdb1`
 
 ---
 Generated from [42maxims/42maxims.github.io](https://github.com/42maxims/42maxims.github.io) by `scripts/export_ai.py`; do not edit by hand. Project text CC BY-SA 4.0; quotes remain the property of their authors and translators.

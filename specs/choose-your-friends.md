@@ -1,6 +1,6 @@
 # Choose your companions wisely.
 
-`choose-your-friends` · Moral Rank 77.4 · **In The 42** (#13) · 7 traditions · [maxim page](https://42maxims.com/maxims/choose-your-friends/) · [evidence](../data/maxims/choose-your-friends.md) · [spec JSON](choose-your-friends.json)
+`choose-your-friends` · Moral Rank 77.4 · **In The 42** (#14) · 7 traditions · [maxim page](https://42maxims.com/maxims/choose-your-friends/) · [evidence](../data/maxims/choose-your-friends.md) · [spec JSON](choose-your-friends.json)
 
 **Applicability:** Partial (applies with adaptation)
 

@@ -1,9 +1,9 @@
 # Let your actions match your words.
 
 - **ID:** `actions-over-words`
-- **Moral Rank:** 75.5 (overall rank 16; #16 in The 42)
-- **Traditions (7):** Buddhism, Christianity, Confucianism, Islam, Judaism, Persian poetry & literature, Stoicism
-- **Quotes:** 8 (8 verified)
+- **Moral Rank:** 87.3 (overall rank 9; #9 in The 42)
+- **Traditions (8):** Buddhism, Christianity, Confucianism, Islam, Judaism, Modern psychology & self-help, Persian poetry & literature, Stoicism
+- **Quotes:** 9 (9 verified)
 - **Page:** https://42maxims.com/maxims/actions-over-words/
 - **AI spec:** [specs/actions-over-words.md](../../specs/actions-over-words.md)
 
@@ -78,6 +78,12 @@ Try this: choose one thing you said you would do this week, however small, and d
 > — Shimon ben Gamliel, Mishnah, Pirkei Avot 1:17, tr. Joshua Kulp (Mishnah Yomit) · Judaism · Classical (200 BCE – 600 CE)
 
 - verification: **verified** · relation: similar · licence: cc-by · translation: Sefaria / Mishnah Yomit by Dr. Joshua Kulp (CC BY) · [source](https://www.sefaria.org/Pirkei_Avot.1.17) · id `q-9b7dd7b03d`
+
+> Children are educated by what the grownup is and not by what he says.
+>
+> — Carl Jung, The Psychology of the Child Archetype (1940), in Collected Works vol. 9, part I, The Archetypes and the Collective Unconscious, §293, tr. R. F. C. Hull; checked in the Internet Archive scan · Modern psychology & self-help · Modern (1800 – 1950)
+
+- verification: **verified** · relation: similar · licence: unstated · [source](https://archive.org/details/c.-g.-jung-collected-works-volume-9i-the-archetypes-of-the-collective-unconscious) · id `q-b06e116c2c`
 
 ---
 Generated from [42maxims/42maxims.github.io](https://github.com/42maxims/42maxims.github.io) by `scripts/export_ai.py`; do not edit by hand. Project text CC BY-SA 4.0; quotes remain the property of their authors and translators.

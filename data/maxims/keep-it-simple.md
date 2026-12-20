@@ -1,7 +1,7 @@
 # Keep it simple.
 
 - **ID:** `keep-it-simple`
-- **Moral Rank:** 39.0 (overall rank 53; Emerging #11: ranked just below the top 42)
+- **Moral Rank:** 39.0 (overall rank 54; Emerging #12: ranked just below the top 42)
 - **Traditions (4):** Judaism, Management & engineering, Popular philosophy, Taoism, Transcendentalism
 - **Quotes:** 5 (3 verified)
 - **Page:** https://42maxims.com/maxims/keep-it-simple/

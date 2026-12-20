@@ -1,7 +1,7 @@
 # People rise to their level of incompetence.
 
 - **ID:** `peter-principle`
-- **Moral Rank:** 36.4 (overall rank 54; Emerging #12: ranked just below the top 42)
+- **Moral Rank:** 36.4 (overall rank 55; Emerging #13: ranked just below the top 42)
 - **Traditions (3):** Confucianism, Management & engineering, Stoicism
 - **Quotes:** 3 (3 verified)
 - **Page:** https://42maxims.com/maxims/peter-principle/

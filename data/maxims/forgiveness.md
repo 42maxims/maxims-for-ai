@@ -1,7 +1,7 @@
 # Forgive, and keep forgiving.
 
 - **ID:** `forgiveness`
-- **Moral Rank:** 94.6 (overall rank 3; #3 in The 42)
+- **Moral Rank:** 94.6 (overall rank 4; #4 in The 42)
 - **Traditions (8):** Christianity, English poetry & literature, Existentialism / Absurdism, Islam, Judaism, Stoicism, Tamil ethics (Tirukkural), Yoruba tradition
 - **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/forgiveness/

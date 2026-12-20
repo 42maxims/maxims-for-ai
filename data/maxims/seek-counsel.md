@@ -1,7 +1,7 @@
 # Seek counsel: don't decide big things alone.
 
 - **ID:** `seek-counsel`
-- **Moral Rank:** 80.2 (overall rank 12; #12 in The 42)
+- **Moral Rank:** 80.2 (overall rank 13; #13 in The 42)
 - **Traditions (8):** Akan (Ashanti) tradition, Buddhism, Confucianism, Ancient Greek epic & drama, Islam, Early Japanese thought (Shōtoku), Judaism, Tamil ethics (Tirukkural)
 - **Quotes:** 11 (11 verified)
 - **Page:** https://42maxims.com/maxims/seek-counsel/

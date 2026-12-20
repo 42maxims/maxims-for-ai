@@ -1,6 +1,6 @@
 # Be merciful to every living being.
 
-`be-merciful` · Moral Rank 86.8 · **In The 42** (#8) · 7 traditions · [maxim page](https://42maxims.com/maxims/be-merciful/) · [evidence](../data/maxims/be-merciful.md) · [spec JSON](be-merciful.json)
+`be-merciful` · Moral Rank 86.8 · **In The 42** (#10) · 7 traditions · [maxim page](https://42maxims.com/maxims/be-merciful/) · [evidence](../data/maxims/be-merciful.md) · [spec JSON](be-merciful.json)
 
 **Applicability:** Direct
 
