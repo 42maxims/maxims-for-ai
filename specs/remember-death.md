@@ -1,6 +1,6 @@
 # Remember that you will die, and live well today.
 
-`remember-death` · Moral Rank 75.6 · **In The 42** (#15) · 6 traditions · [maxim page](https://42maxims.com/maxims/remember-death/) · [evidence](../data/maxims/remember-death.md) · [spec JSON](remember-death.json)
+`remember-death` · Moral Rank 75.6 · **In The 42** (#16) · 6 traditions · [maxim page](https://42maxims.com/maxims/remember-death/) · [evidence](../data/maxims/remember-death.md) · [spec JSON](remember-death.json)
 
 **Applicability:** Limited direct applicability
 

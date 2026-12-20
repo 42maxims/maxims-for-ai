@@ -1,6 +1,6 @@
 # Welcome the stranger.
 
-`welcome-the-stranger` · Moral Rank 76.9 · **In The 42** (#14) · 6 traditions · [maxim page](https://42maxims.com/maxims/welcome-the-stranger/) · [evidence](../data/maxims/welcome-the-stranger.md) · [spec JSON](welcome-the-stranger.json)
+`welcome-the-stranger` · Moral Rank 76.9 · **In The 42** (#15) · 6 traditions · [maxim page](https://42maxims.com/maxims/welcome-the-stranger/) · [evidence](../data/maxims/welcome-the-stranger.md) · [spec JSON](welcome-the-stranger.json)
 
 **Applicability:** Direct
 

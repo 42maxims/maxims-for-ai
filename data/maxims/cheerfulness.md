@@ -1,7 +1,7 @@
 # Keep a cheerful heart.
 
 - **ID:** `cheerfulness`
-- **Moral Rank:** 92.3 (overall rank 5; #5 in The 42)
+- **Moral Rank:** 92.3 (overall rank 6; #6 in The 42)
 - **Traditions (8):** Christianity, Confucianism, English poetry & literature, 19th-century German philosophy, Islam, Judaism, Stoicism, Tamil ethics (Tirukkural)
 - **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/cheerfulness/

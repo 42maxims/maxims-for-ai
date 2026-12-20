@@ -39,7 +39,7 @@ scripts/
   check.py             validation run by CI
 ```
 
-Current counts: 58 maxims (42 in The 42, 16 Emerging), 387 quotes, 58 specs, 117 evaluation scenarios, 41 Lean theorems. [data/export.json](data/export.json) always has the live numbers.
+Current counts: 58 maxims (42 in The 42, 16 Emerging), 390 quotes, 58 specs, 117 evaluation scenarios, 41 Lean theorems. [data/export.json](data/export.json) always has the live numbers.
 
 ## Using the data
 

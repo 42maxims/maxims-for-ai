@@ -1,6 +1,6 @@
 # People rise to their level of incompetence.
 
-`peter-principle` · Moral Rank 36.4 · Emerging (#12: ranked just below the top 42) · 3 traditions · [maxim page](https://42maxims.com/maxims/peter-principle/) · [evidence](../data/maxims/peter-principle.md) · [spec JSON](peter-principle.json)
+`peter-principle` · Moral Rank 36.4 · Emerging (#13: ranked just below the top 42) · 3 traditions · [maxim page](https://42maxims.com/maxims/peter-principle/) · [evidence](../data/maxims/peter-principle.md) · [spec JSON](peter-principle.json)
 
 **Applicability:** Limited direct applicability
 

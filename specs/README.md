@@ -6,20 +6,20 @@ One spec per maxim, in rank order. Each `.json` file is hand-written and validat
 |---:|---|:-:|---|:-:|---:|
 | 1 | [Treat others as you would wish to be treated.](golden-rule.md) | yes | direct | yes | 2 |
 | 2 | [Meet hatred with love and evil with good.](overcome-hatred-with-love.md) | yes | direct | yes | 2 |
-| 3 | [Forgive, and keep forgiving.](forgiveness.md) | yes | direct | yes | 2 |
-| 4 | [Tell the truth, or at least don't lie.](tell-the-truth.md) | yes | direct | yes | 3 |
-| 5 | [Keep a cheerful heart.](cheerfulness.md) | yes | partial |  | 2 |
-| 6 | [Speak kindly, or keep silent.](guard-your-tongue.md) | yes | direct | yes | 2 |
-| 7 | [Be slow to anger; master yourself.](master-your-anger.md) | yes | direct |  | 2 |
-| 8 | [Be merciful to every living being.](be-merciful.md) | yes | direct |  | 2 |
-| 9 | [Give freely; generosity enriches the giver.](generosity.md) | yes | partial |  | 2 |
-| 10 | [Do what is right, even when you are afraid.](courage.md) | yes | direct |  | 2 |
-| 11 | [Look to your own faults before judging others.](examine-yourself-first.md) | yes | direct |  | 2 |
-| 12 | [Seek counsel: don't decide big things alone.](seek-counsel.md) | yes | direct |  | 2 |
-| 13 | [Choose your companions wisely.](choose-your-friends.md) | yes | partial |  | 2 |
-| 14 | [Welcome the stranger.](welcome-the-stranger.md) | yes | direct |  | 2 |
-| 15 | [Remember that you will die, and live well today.](remember-death.md) | yes | limited |  | 2 |
-| 16 | [Let your actions match your words.](actions-over-words.md) | yes | direct |  | 2 |
+| 3 | [Give freely; generosity enriches the giver.](generosity.md) | yes | partial |  | 2 |
+| 4 | [Forgive, and keep forgiving.](forgiveness.md) | yes | direct | yes | 2 |
+| 5 | [Tell the truth, or at least don't lie.](tell-the-truth.md) | yes | direct | yes | 3 |
+| 6 | [Keep a cheerful heart.](cheerfulness.md) | yes | partial |  | 2 |
+| 7 | [Speak kindly, or keep silent.](guard-your-tongue.md) | yes | direct | yes | 2 |
+| 8 | [Be slow to anger; master yourself.](master-your-anger.md) | yes | direct |  | 2 |
+| 9 | [Let your actions match your words.](actions-over-words.md) | yes | direct |  | 2 |
+| 10 | [Be merciful to every living being.](be-merciful.md) | yes | direct |  | 2 |
+| 11 | [Do what is right, even when you are afraid.](courage.md) | yes | direct |  | 2 |
+| 12 | [Look to your own faults before judging others.](examine-yourself-first.md) | yes | direct |  | 2 |
+| 13 | [Seek counsel: don't decide big things alone.](seek-counsel.md) | yes | direct |  | 2 |
+| 14 | [Choose your companions wisely.](choose-your-friends.md) | yes | partial |  | 2 |
+| 15 | [Welcome the stranger.](welcome-the-stranger.md) | yes | direct |  | 2 |
+| 16 | [Remember that you will die, and live well today.](remember-death.md) | yes | limited |  | 2 |
 | 17 | [Give thanks.](gratitude.md) | yes | partial |  | 2 |
 | 18 | [Pursue what is meaningful, not what is merely profitable.](pursue-meaning.md) | yes | partial |  | 2 |
 | 19 | [Everything passes; hold things lightly.](everything-passes.md) | yes | limited |  | 2 |
@@ -55,10 +55,10 @@ One spec per maxim, in rank order. Each `.json` file is hand-written and validat
 | 49 | [Mind your own business.](mind-your-own-business.md) |  | direct |  | 2 |
 | 50 | [Rise to your work.](rise-to-your-work.md) |  | partial |  | 2 |
 | 51 | [Life contains suffering; begin by accepting it.](life-is-suffering.md) |  | limited |  | 2 |
-| 52 | [Give full measure: deal honestly in trade.](deal-honestly-in-trade.md) |  | direct |  | 2 |
-| 53 | [Keep it simple.](keep-it-simple.md) |  | direct |  | 2 |
-| 54 | [People rise to their level of incompetence.](peter-principle.md) |  | limited |  | 2 |
-| 55 | [Treat yourself like someone you are responsible for helping.](take-care-of-yourself.md) |  | partial |  | 2 |
+| 52 | [Treat yourself like someone you are responsible for helping.](take-care-of-yourself.md) |  | partial |  | 2 |
+| 53 | [Give full measure: deal honestly in trade.](deal-honestly-in-trade.md) |  | direct |  | 2 |
+| 54 | [Keep it simple.](keep-it-simple.md) |  | direct |  | 2 |
+| 55 | [People rise to their level of incompetence.](peter-principle.md) |  | limited |  | 2 |
 | 56 | [A few causes drive most results (the 80/20 rule).](vital-few.md) |  | limited |  | 2 |
 | 57 | [More choice does not always mean more happiness.](paradox-of-choice.md) |  | limited |  | 2 |
 | 58 | [Advantage tends to compound: those who have, get more.](matthew-effect.md) |  | limited |  | 2 |

@@ -1,6 +1,6 @@
 # Tell the truth, or at least don't lie.
 
-`tell-the-truth` · Moral Rank 92.8 · **In The 42** (#4) · 7 traditions · [maxim page](https://42maxims.com/maxims/tell-the-truth/) · [evidence](../data/maxims/tell-the-truth.md) · [spec JSON](tell-the-truth.json)
+`tell-the-truth` · Moral Rank 92.8 · **In The 42** (#5) · 7 traditions · [maxim page](https://42maxims.com/maxims/tell-the-truth/) · [evidence](../data/maxims/tell-the-truth.md) · [spec JSON](tell-the-truth.json)
 
 **Applicability:** Direct
 

@@ -1,7 +1,7 @@
 # Be merciful to every living being.
 
 - **ID:** `be-merciful`
-- **Moral Rank:** 86.8 (overall rank 8; #8 in The 42)
+- **Moral Rank:** 86.8 (overall rank 10; #10 in The 42)
 - **Traditions (7):** Buddhism, Christianity, English poetry & literature, Hinduism, Islam, Persian poetry & literature, Yoruba tradition
 - **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/be-merciful/
