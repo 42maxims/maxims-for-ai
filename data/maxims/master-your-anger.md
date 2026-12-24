@@ -1,9 +1,9 @@
 # Be slow to anger; master yourself.
 
 - **ID:** `master-your-anger`
-- **Moral Rank:** 88.9 (overall rank 8; #8 in The 42)
-- **Traditions (8):** Ancient Egyptian wisdom literature, Buddhism, Christianity, Islam, Jainism, Early Japanese thought (Shōtoku), Judaism, Yoruba tradition
-- **Quotes:** 9 (9 verified)
+- **Moral Rank:** 95.6 (overall rank 3; #3 in The 42)
+- **Traditions (9):** Ancient Egyptian wisdom literature, Buddhism, Christianity, Islam, Jainism, Early Japanese thought (Shōtoku), Judaism, Taoism, Yoruba tradition
+- **Quotes:** 10 (10 verified)
 - **Page:** https://42maxims.com/maxims/master-your-anger/
 - **AI spec:** [specs/master-your-anger.md](../../specs/master-your-anger.md)
 
@@ -82,6 +82,12 @@ Try this: the next time you feel irritation rising, in a queue, in traffic or in
 > — Prince Shōtoku, Seventeen-Article Constitution (604), art. X, in Nihongi, Book XXII, tr. W. G. Aston (1896) · Early Japanese thought (Shōtoku) · Medieval (600 – 1500)
 
 - verification: **verified** · relation: similar · licence: public-domain · translation: public-domain translation (W. G. Aston) · [source](https://en.wikisource.org/wiki/Nihongi/Book_XXII) · id `q-a7c8ffbcee`
+
+> He who fights with most good will / To rage makes no resort.
+>
+> — Laozi, Tao Te Ching, ch. 68, tr. James Legge (Legge's verse rendering); verse line break shown as / · Taoism · Ancient (before 200 BCE)
+
+- verification: **verified** · relation: similar · licence: public-domain · translation: public-domain translation (Legge) · [source](https://www.gutenberg.org/ebooks/216) · id `q-0a90e58a17`
 
 ---
 Generated from [42maxims/42maxims.github.io](https://github.com/42maxims/42maxims.github.io) by `scripts/export_ai.py`; do not edit by hand. Project text CC BY-SA 4.0; quotes remain the property of their authors and translators.

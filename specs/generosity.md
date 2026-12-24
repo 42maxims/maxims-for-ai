@@ -1,6 +1,6 @@
 # Give freely; generosity enriches the giver.
 
-`generosity` · Moral Rank 94.6 · **In The 42** (#3) · 8 traditions · [maxim page](https://42maxims.com/maxims/generosity/) · [evidence](../data/maxims/generosity.md) · [spec JSON](generosity.json)
+`generosity` · Moral Rank 94.6 · **In The 42** (#4) · 8 traditions · [maxim page](https://42maxims.com/maxims/generosity/) · [evidence](../data/maxims/generosity.md) · [spec JSON](generosity.json)
 
 **Applicability:** Partial (applies with adaptation)
 

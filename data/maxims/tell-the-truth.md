@@ -1,7 +1,7 @@
 # Tell the truth, or at least don't lie.
 
 - **ID:** `tell-the-truth`
-- **Moral Rank:** 92.8 (overall rank 5; #5 in The 42)
+- **Moral Rank:** 92.8 (overall rank 6; #6 in The 42)
 - **Traditions (7):** Akan (Ashanti) tradition, Buddhism, Christianity, Hinduism, Judaism, Modern psychology & self-help, Russian literature & thought
 - **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/tell-the-truth/

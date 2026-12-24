@@ -2,7 +2,7 @@
  "about": "42 Maxims: rules for life that many traditions rediscover, each with exact sourced quotes, ranked by Moral Rank (how widely and independently traditions arrived at the idea: convergence, not truth or moral worth). Generated from the site repo by scripts/export_ai.py; do not edit by hand.",
  "licence": "CC BY-SA 4.0 for the project's own writing and data (maxims, summaries, stories, scores). Quotes remain the property of their authors and translators; see each quote's translation, licence and licence_note.",
  "source_repo": "https://github.com/42maxims/42maxims.github.io",
- "source_commit": "917e93508265dc7cf2bd0cd65a84dc727c437b30",
+ "source_commit": "9856e48aa5bb84f20b3902cfae49347c3a061192",
  "ranking": {
   "method": "https://42maxims.com/method/",
   "the_42_rule": "The 42 highest-ranked maxims shared by at least 2 traditions and not on hold; ties broken by T, then K, then data-file order.",
@@ -1127,15 +1127,439 @@
    ]
   },
   {
+   "id": "master-your-anger",
+   "maxim": "Be slow to anger; master yourself.",
+   "summary": "Anger arrives quickly and leaves damage behind it. Real strength, these voices agree, lies less in overpowering others than in holding the reins of our own temper.",
+   "story": "Picture the moment just before you say something you will regret. Your face is hot, the sentence is ready, and part of you is already enjoying it. Nearly every tradition has something to say about that moment, and they agree on one thing: whoever can wait there is stronger than whoever cannot.\n\nThe Book of Proverbs ranks self-control above force: “He that is slow to anger is better than the mighty; and he that ruleth his spirit than he that taketh a city.” The Prophet Muhammad, in Sahih al-Bukhari, says the same in different words: “The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.” And the Jain Uttaradhyayana Sutra, attributed to Mahavira, says, “Though a man should conquer thousands and thousands of valiant (foes), greater will be his victory if he conquers nobody but himself.”\n\nThe Buddha uses the picture of a chariot in the Dhammapada: “He who holds back rising anger like a rolling chariot, him I call a real driver; other people are but holding the reins.” Anger, in this picture, is a team of horses that runs whether we steer it or not.\n\nSeveral voices give practical steps. The letter of James says, “let every man be swift to hear, slow to speak, slow to wrath.” Ptahhotep, in ancient Egypt, warns, “The wrathful heart speaketh fiery words,” and advises, “control thyself.” The Qur'an speaks of those “who master their anger, and forgive others!” A Yoruba proverb says, “Anger does nobody good, / But patience is the father of kindness.” And Prince Shōtoku, in his Seventeen-Article Constitution, asks, “Let us cease from wrath, and refrain from angry looks.”\n\nNotice that none of these voices says anger is a sin to be ashamed of, or that we should never feel it. The word that keeps coming up is mastery: feeling the heat and still choosing what to do with it. Anger tells us that something matters. The skill is in answering it on purpose instead of in a rush.\n\nThat skill is learned the way any other is, by practice, and you do not need a crisis for it. Small annoyances will do.\n\nTry this: the next time you feel irritation rising, in a queue, in traffic or in an argument at home, say nothing for the length of one slow breath. Then decide what you want to do. Even if you decide to speak firmly, you will be doing it as the driver, not the horses.",
+   "moral_rank": 95.6,
+   "rank": 3,
+   "in_the_42": true,
+   "list": "the-42",
+   "list_position": 3,
+   "emerging_reason": null,
+   "on_hold": false,
+   "score": {
+    "Q": 7.3,
+    "K": 7.3,
+    "T": 5.2525,
+    "R": 4,
+    "E": 26.575607,
+    "traditions": 9
+   },
+   "traditions": [
+    {
+     "id": "ancient-egypt",
+     "name": "Ancient Egyptian wisdom literature",
+     "derives_from": []
+    },
+    {
+     "id": "buddhism",
+     "name": "Buddhism",
+     "derives_from": []
+    },
+    {
+     "id": "christianity",
+     "name": "Christianity",
+     "derives_from": [
+      "judaism"
+     ]
+    },
+    {
+     "id": "islam",
+     "name": "Islam",
+     "derives_from": [
+      "judaism",
+      "christianity"
+     ]
+    },
+    {
+     "id": "jainism",
+     "name": "Jainism",
+     "derives_from": []
+    },
+    {
+     "id": "japanese-thought",
+     "name": "Early Japanese thought (Shōtoku)",
+     "derives_from": [
+      "confucianism",
+      "buddhism"
+     ]
+    },
+    {
+     "id": "judaism",
+     "name": "Judaism",
+     "derives_from": []
+    },
+    {
+     "id": "taoism",
+     "name": "Taoism",
+     "derives_from": []
+    },
+    {
+     "id": "yoruba",
+     "name": "Yoruba tradition",
+     "derives_from": []
+    }
+   ],
+   "quote_count": 10,
+   "verified_quote_count": 10,
+   "lean_modelled": false,
+   "lean_theorems": [],
+   "links": {
+    "page": "https://42maxims.com/maxims/master-your-anger/",
+    "formal": null,
+    "spec": "specs/master-your-anger.md",
+    "further_reading": []
+   },
+   "books": [
+    {
+     "title": "Dhammapada",
+     "author": "The Buddha",
+     "voice": "the-buddha",
+     "source_id": "dhammapada",
+     "where": "Chapter XVII, Anger (verses 221–234)",
+     "why": "A short chapter of verses on letting go of anger and holding it back like a charioteer holds a rolling chariot.",
+     "rel": "core",
+     "access": "free",
+     "url": "https://www.gutenberg.org/ebooks/2017",
+     "translation": "public-domain translation (F. Max Müller)"
+    },
+    {
+     "title": "Book of Proverbs",
+     "author": "Hebrew wisdom writers",
+     "voice": "hebrew-wisdom-writers",
+     "source_id": "proverbs",
+     "where": "Chapters 15–16",
+     "why": "From “a soft answer turneth away wrath” to “he that is slow to anger is better than the mighty”: practical wisdom on cooling a temper.",
+     "rel": "core",
+     "access": "free",
+     "url": "https://www.biblegateway.com/passage/?search=Proverbs+15-16&version=KJV",
+     "translation": "King James Version (public domain)"
+    }
+   ],
+   "quotes": [
+    {
+     "id": "q-1b728e385d",
+     "text": "He that is slow to anger is better than the mighty; and he that ruleth his spirit than he that taketh a city.",
+     "thinker": "Book of Proverbs",
+     "voice": {
+      "id": "hebrew-wisdom-writers",
+      "name": "Hebrew wisdom writers",
+      "url": "https://42maxims.com/voices/hebrew-wisdom-writers/"
+     },
+     "tradition": {
+      "id": "judaism",
+      "name": "Judaism"
+     },
+     "period": {
+      "id": "axial",
+      "label": "Ancient (before 200 BCE)"
+     },
+     "work": "Proverbs 16:32 (KJV)",
+     "source": {
+      "id": "proverbs",
+      "title": "Book of Proverbs",
+      "url": "https://42maxims.com/sources/proverbs/"
+     },
+     "source_url": "https://www.gutenberg.org/ebooks/10",
+     "translation": "King James Version (public domain)",
+     "licence": "public-domain",
+     "licence_note": "The translation (or original text) is in the public domain.",
+     "verification": "verified",
+     "relation": "expresses",
+     "confidence": 0.95
+    },
+    {
+     "id": "q-e3f99cc273",
+     "text": "Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:",
+     "thinker": "James",
+     "voice": {
+      "id": "james",
+      "name": "James",
+      "url": "https://42maxims.com/voices/james/"
+     },
+     "tradition": {
+      "id": "christianity",
+      "name": "Christianity"
+     },
+     "period": {
+      "id": "classical",
+      "label": "Classical (200 BCE – 600 CE)"
+     },
+     "work": "James 1:19 (KJV)",
+     "source": {
+      "id": "epistle-of-james",
+      "title": "Epistle of James",
+      "url": "https://42maxims.com/sources/epistle-of-james/"
+     },
+     "source_url": "https://www.gutenberg.org/ebooks/10",
+     "translation": "King James Version (public domain)",
+     "licence": "public-domain",
+     "licence_note": "The translation (or original text) is in the public domain.",
+     "verification": "verified",
+     "relation": "expresses",
+     "confidence": 0.85
+    },
+    {
+     "id": "q-7c56f48397",
+     "text": "He who holds back rising anger like a rolling chariot, him I call a real driver; other people are but holding the reins.",
+     "thinker": "The Buddha",
+     "voice": {
+      "id": "the-buddha",
+      "name": "The Buddha",
+      "url": "https://42maxims.com/voices/the-buddha/"
+     },
+     "tradition": {
+      "id": "buddhism",
+      "name": "Buddhism"
+     },
+     "period": {
+      "id": "axial",
+      "label": "Ancient (before 200 BCE)"
+     },
+     "work": "Dhammapada 222, tr. F. Max Müller",
+     "source": {
+      "id": "dhammapada",
+      "title": "Dhammapada",
+      "url": "https://42maxims.com/sources/dhammapada/"
+     },
+     "source_url": "https://www.gutenberg.org/ebooks/2017",
+     "translation": "public-domain translation (Müller)",
+     "licence": "public-domain",
+     "licence_note": "The translation (or original text) is in the public domain.",
+     "verification": "verified",
+     "relation": "expresses",
+     "confidence": 0.9
+    },
+    {
+     "id": "q-6f8a55f4d9",
+     "text": "The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.",
+     "thinker": "The Prophet Muhammad (narrated by Abu Huraira)",
+     "voice": {
+      "id": "muhammad",
+      "name": "The Prophet Muhammad",
+      "url": "https://42maxims.com/voices/muhammad/"
+     },
+     "tradition": {
+      "id": "islam",
+      "name": "Islam"
+     },
+     "period": {
+      "id": "medieval",
+      "label": "Medieval (600 – 1500)"
+     },
+     "work": "Sahih al-Bukhari 6114",
+     "source": {
+      "id": "sahih-al-bukhari",
+      "title": "Sahih al-Bukhari",
+      "url": "https://42maxims.com/sources/sahih-al-bukhari/"
+     },
+     "source_url": "https://sunnah.com/bukhari:6114",
+     "translation": "Muhsin Khan translation, as given on sunnah.com",
+     "licence": "unstated",
+     "licence_note": "No licence is stated in the source data (original-language text, or a published translation). Treat it as a short quotation and keep the credit.",
+     "verification": "verified",
+     "relation": "expresses",
+     "confidence": 0.95
+    },
+    {
+     "id": "q-82c5dbdc81",
+     "text": "Who give alms, alike in prosperity and in success, and who master their anger, and forgive others! God loveth the doers of good.",
+     "thinker": "The Qur'an",
+     "voice": {
+      "id": "quran",
+      "name": "The Qur'an",
+      "url": "https://42maxims.com/voices/quran/"
+     },
+     "tradition": {
+      "id": "islam",
+      "name": "Islam"
+     },
+     "period": {
+      "id": "medieval",
+      "label": "Medieval (600 – 1500)"
+     },
+     "work": "Qur'an 3:134 (Sura Al 'Imran), tr. J. M. Rodwell",
+     "source": {
+      "id": "quran",
+      "title": "The Qur'an",
+      "url": "https://42maxims.com/sources/quran/"
+     },
+     "source_url": "https://www.gutenberg.org/ebooks/2800",
+     "translation": "public-domain translation (J. M. Rodwell)",
+     "licence": "public-domain",
+     "licence_note": "The translation (or original text) is in the public domain.",
+     "verification": "verified",
+     "relation": "expresses",
+     "confidence": 0.85
+    },
+    {
+     "id": "q-ae17b56046",
+     "text": "Be not silent, but beware of interruption and of answering words with heat. Put it far from thee; control thyself. The wrathful heart speaketh fiery words; it darteth out at the man of peace that approacheth, stopping his path.",
+     "thinker": "Ptahhotep",
+     "voice": {
+      "id": "ptahhotep",
+      "name": "Ptahhotep",
+      "url": "https://42maxims.com/voices/ptahhotep/"
+     },
+     "tradition": {
+      "id": "ancient-egypt",
+      "name": "Ancient Egyptian wisdom literature"
+     },
+     "period": {
+      "id": "axial",
+      "label": "Ancient (before 200 BCE)"
+     },
+     "work": "The Instruction of Ptah-hotep, §25, tr. Battiscombe G. Gunn (1906)",
+     "source": {
+      "id": "instruction-of-ptahhotep",
+      "title": "The Instruction of Ptahhotep",
+      "url": "https://42maxims.com/sources/instruction-of-ptahhotep/"
+     },
+     "source_url": "https://www.gutenberg.org/ebooks/30508",
+     "translation": "public-domain translation (Battiscombe G. Gunn)",
+     "licence": "public-domain",
+     "licence_note": "The translation (or original text) is in the public domain.",
+     "verification": "verified",
+     "relation": "similar",
+     "confidence": 0.8
+    },
+    {
+     "id": "q-2316ef8a1a",
+     "text": "Though a man should conquer thousands and thousands of valiant (foes), greater will be his victory if he conquers nobody but himself.",
+     "thinker": "Mahavira (Uttaradhyayana Sutra)",
+     "voice": {
+      "id": "mahavira",
+      "name": "Mahavira",
+      "url": "https://42maxims.com/voices/mahavira/"
+     },
+     "tradition": {
+      "id": "jainism",
+      "name": "Jainism"
+     },
+     "period": {
+      "id": "axial",
+      "label": "Ancient (before 200 BCE)"
+     },
+     "work": "Uttaradhyayana Sutra IX.34, tr. Hermann Jacobi (Sacred Books of the East 45, 1895). Self-conquest in general rather than anger alone.",
+     "source": {
+      "id": "uttaradhyayana-sutra",
+      "title": "Uttaradhyayana Sutra",
+      "url": "https://42maxims.com/sources/uttaradhyayana-sutra/"
+     },
+     "source_url": "https://archive.sacred-texts.com/jai/sbe45/sbe4511.htm",
+     "translation": "public-domain translation (Hermann Jacobi)",
+     "licence": "public-domain",
+     "licence_note": "The translation (or original text) is in the public domain.",
+     "verification": "verified",
+     "relation": "similar",
+     "confidence": 0.75
+    },
+    {
+     "id": "q-52ad51dd00",
+     "text": "Anger does nobody good, / But patience is the father of kindness. / Anger draws arrows from the quiver, / But good words draw kola-nuts from the bag.",
+     "thinker": "Yoruba proverb",
+     "voice": {
+      "id": "yoruba-proverbs",
+      "name": "Yoruba proverbs",
+      "url": "https://42maxims.com/voices/yoruba-proverbs/"
+     },
+     "tradition": {
+      "id": "yoruba",
+      "name": "Yoruba tradition"
+     },
+     "period": {
+      "id": "modern",
+      "label": "Modern (1800 – 1950)"
+     },
+     "work": "Yoruba aphorism 5 (couplet sayings), as recorded and translated by A. B. Ellis, The Yoruba-Speaking Peoples of the Slave Coast of West Africa (1894), ch. XIII; line breaks shown as /. The saying is older than its 1894 recording.",
+     "source": {
+      "id": "yoruba-speaking-peoples",
+      "title": "The Yoruba-Speaking Peoples of the Slave Coast of West Africa",
+      "url": "https://42maxims.com/sources/yoruba-speaking-peoples/"
+     },
+     "source_url": "https://archive.sacred-texts.com/afr/yor/yor11.htm",
+     "translation": "public-domain translation (A. B. Ellis)",
+     "licence": "public-domain",
+     "licence_note": "The translation (or original text) is in the public domain.",
+     "verification": "verified",
+     "relation": "similar",
+     "confidence": 0.8
+    },
+    {
+     "id": "q-a7c8ffbcee",
+     "text": "Let us cease from wrath, and refrain from angry looks. Nor let us be resentful when others differ from us. For all men have hearts, and each heart has its own leanings.",
+     "thinker": "Prince Shōtoku",
+     "voice": {
+      "id": "prince-shotoku",
+      "name": "Prince Shōtoku",
+      "url": "https://42maxims.com/voices/prince-shotoku/"
+     },
+     "tradition": {
+      "id": "japanese-thought",
+      "name": "Early Japanese thought (Shōtoku)"
+     },
+     "period": {
+      "id": "medieval",
+      "label": "Medieval (600 – 1500)"
+     },
+     "work": "Seventeen-Article Constitution (604), art. X, in Nihongi, Book XXII, tr. W. G. Aston (1896)",
+     "source": {
+      "id": "seventeen-article-constitution",
+      "title": "Seventeen-Article Constitution",
+      "url": "https://42maxims.com/sources/seventeen-article-constitution/"
+     },
+     "source_url": "https://en.wikisource.org/wiki/Nihongi/Book_XXII",
+     "translation": "public-domain translation (W. G. Aston)",
+     "licence": "public-domain",
+     "licence_note": "The translation (or original text) is in the public domain.",
+     "verification": "verified",
+     "relation": "similar",
+     "confidence": 0.85
+    },
+    {
+     "id": "q-0a90e58a17",
+     "text": "He who fights with most good will / To rage makes no resort.",
+     "thinker": "Laozi",
+     "voice": {
+      "id": "laozi",
+      "name": "Laozi",
+      "url": "https://42maxims.com/voices/laozi/"
+     },
+     "tradition": {
+      "id": "taoism",
+      "name": "Taoism"
+     },
+     "period": {
+      "id": "axial",
+      "label": "Ancient (before 200 BCE)"
+     },
+     "work": "Tao Te Ching, ch. 68, tr. James Legge (Legge's verse rendering); verse line break shown as /",
+     "source": {
+      "id": "tao-te-ching",
+      "title": "Tao Te Ching (Daodejing)",
+      "url": "https://42maxims.com/sources/tao-te-ching/"
+     },
+     "source_url": "https://www.gutenberg.org/ebooks/216",
+     "translation": "public-domain translation (Legge)",
+     "licence": "public-domain",
+     "licence_note": "The translation (or original text) is in the public domain.",
+     "verification": "verified",
+     "relation": "similar",
+     "confidence": 0.8
+    }
+   ]
+  },
+  {
    "id": "generosity",
    "maxim": "Give freely; generosity enriches the giver.",
    "summary": "What we give away has a strange way of coming back as a fuller life. An open hand makes room for connection, and it loosens the grip that possessions can have on us.",
    "story": "Here is a strange sum. If I give something away, I have less. Yet the voices in almost every tradition say that the giver ends up with more, though not always in money.\n\nIn the Acts of the Apostles, Paul reminds his listeners to “remember the words of the Lord Jesus, how he said, It is more blessed to give than to receive.” The Book of Proverbs says, “The liberal soul shall be made fat: and he that watereth shall be watered also himself.” The image is a gardener: the one who waters the plants is refreshed too.\n\nThe Tao Te Ching, in chapter 81, goes further and turns the sum upside down: “The more that he expends for others, the more does he possess of his own; the more that he gives to others, the more does he have himself.” The Prophet Muhammad, in Sahih Muslim, says simply, “Charity does not decrease wealth.” The Buddha, in the Dhammapada, says that “a wise man rejoices in liberality.”\n\nNotice what these sayings say about the giver. They do not say giving is a duty we do grudgingly. They speak of being blessed, refreshed and made rich. Giving, in this view, is good for the person who does it, as well as for the one who receives.\n\nThe Instruction of Ptahhotep, from ancient Egypt, is practical about it: “bread is to be shared.” And Ohiyesa (Charles Eastman), in The Soul of the Indian, describes how generosity was taught: “Therefore the child must early learn the beauty of generosity,” so that he “may taste the happiness of giving.” The idea is that generosity is a habit, and that happiness comes from the practice, not only from the thought.\n\nAn open hand also loosens our grip on things. Possessions that we hold tightly end up holding us. When we give, we remind ourselves that we do not need to cling to everything we have.\n\nGenerosity does not need large sums. Time counts, and so do attention, patience and a kind word. What matters is the opening of the hand.\n\nTry this today: give something away that costs you a little. It might be a few minutes listening to someone, a meal for a neighbour, or a small gift for no reason. Then notice how you feel afterwards, and whether the sum still looks the same.",
    "moral_rank": 94.6,
-   "rank": 3,
+   "rank": 4,
    "in_the_42": true,
    "list": "the-42",
-   "list_position": 3,
+   "list_position": 4,
    "emerging_reason": null,
    "on_hold": false,
    "score": {
@@ -1471,10 +1895,10 @@
    "summary": "Everyone stumbles, and everyone needs pardon at some point. Letting go of a grievance frees the one who forgives as much as the one forgiven.",
    "story": "Everyone gets things wrong. We say the careless word, forget the promise, let someone down. Sooner or later each of us needs pardon, and sooner or later each of us is asked to give it.\n\nThe difficulty is that holding a grievance can feel like holding power. If I keep the wrong alive, perhaps it will not be forgotten. But grudges are heavy to carry, and mostly they weigh on the one who carries them. Forgiveness is how we put the weight down.\n\nMany traditions say so, and several say it with surprising generosity. In the gospel of Matthew, Peter asks how often he should forgive, and Jesus answers, “I say not unto thee, Until seven times: but, Until seventy times seven.” The Qur'an asks, “Let them forgive and show indulgence. Yearn ye not that Allah may forgive you?” The Book of Proverbs says, “it is his glory to pass over a transgression.” From a very different corner, a Yoruba proverb recorded in the nineteenth century says, “He who forgives ends the quarrel.”\n\nPhilosophers and poets say it too. Marcus Aurelius writes, “It is peculiar to man to love even those who do wrong.” Alexander Pope, in An Essay on Criticism, puts it in a single line: “To err is human, to forgive, divine.” And Søren Kierkegaard, in Works of Love, describes what forgiving looks like when it is done wholeheartedly: “he forgives, he forgets, he blots out the sin, in love he turns toward the one he forgives.”\n\nNotice the shape of these sayings. They are not about the other person deserving it. They talk about what forgiving does: it ends the quarrel, it is a glory, it is human. Forgiving is not the same as saying that what happened was fine, and it does not always mean going back to how things were. It means deciding that the wrong will no longer run our days.\n\nNotice also the second half of the maxim, keep forgiving. Often we forgive once and then find the hurt back again the next morning. That is normal. The old advice is simply to forgive again, as many times as it takes.\n\nHere is a small way to start. Think of one grievance you are carrying right now. You do not have to speak to anyone. Just tell yourself quietly that you are letting it go, and then do one small kind thing, such as sending a friendly message or making that person a cup of tea. If the grievance returns tomorrow, say it again.",
    "moral_rank": 94.6,
-   "rank": 4,
+   "rank": 5,
    "in_the_42": true,
    "list": "the-42",
-   "list_position": 4,
+   "list_position": 5,
    "emerging_reason": null,
    "on_hold": false,
    "score": {
@@ -1833,10 +2257,10 @@
    "summary": "Honesty keeps our footing sure. Each small truth makes the world, and ourselves, a little easier to trust.",
    "story": "Most of us do not think of ourselves as liars. Yet small untruths slip out all the time: the polite excuse, the little exaggeration, the story that makes us look a bit better. Each one seems harmless. Together they wear away something precious, which is being someone others can believe.\n\nMany traditions saw this clearly. The Book of Proverbs says, “they that deal truly are his delight.” In the Dhammapada the Buddha advises, “Speak the truth, do not yield to anger.” The Taittiriya Upanishad, in a teacher's parting words to his pupil, says simply, “Say what is true! Do thy duty!” In his letter to the Ephesians, Paul the Apostle gives a reason that suits daily life: “speak every man truth with his neighbour: for we are members one of another.” A lie, on that view, is a small crack in the thing that holds us together.\n\nAn Akan proverb recorded by R. Sutherland Rattray adds a warning about how much one lie can cost: “One falsehood spoils a thousand truths.” If people catch you in one lie, they begin to doubt all the rest.\n\nThere is one more kind of lie, and it may be the hardest: the lie we tell ourselves. Dostoevsky, in The Brothers Karamazov, has Father Zossima say, “Above all, don't lie to yourself.”\n\nYou may have noticed that the maxim is phrased modestly: tell the truth, or at least don't lie. Jordan Peterson gives the same wording as Rule 8 in 12 Rules for Life: “Tell the truth—or, at least, don't lie.” Full honesty can be difficult. It takes courage, and sometimes it is unkind or unwise to say everything. Aleksandr Solzhenitsyn, in Live Not by Lies, sets the bar in the same place. He wrote, “We are not called upon to step out onto the square and shout out the truth,” but “let us at least refuse to say what we do not think!” The floor is simple: do not say what you know to be false.\n\nThat makes this a simple maxim to start with, because it begins with what you will not do. Today, listen for one small untruth in your own speech, perhaps an excuse or an inflated story. When you notice it, use one plain true sentence instead. If the truth would be needlessly hurtful, say less, or say nothing, but do not say what is false.",
    "moral_rank": 92.8,
-   "rank": 5,
+   "rank": 6,
    "in_the_42": true,
    "list": "the-42",
-   "list_position": 5,
+   "list_position": 6,
    "emerging_reason": null,
    "on_hold": false,
    "score": {
@@ -2188,10 +2612,10 @@
    "summary": "A merry heart is its own medicine: it lightens the load, steadies us in hard times and warms the people around us. Cheerfulness is not pretending that nothing hurts, but meeting the day, and whoever is in it, with good humour and hope.",
    "story": "Cheerfulness sometimes gets a bad name. It can sound like putting on a brave face or ignoring problems. But the old sayings do not mean that. They treat cheerfulness as a quiet kind of strength, a way of meeting the day, and the people in it, with good humour and hope.\n\nThe Book of Proverbs calls it medicine: “A merry heart doeth good like a medicine: but a broken spirit drieth the bones.” Shakespeare puts it more lightly, in a song from The Winter's Tale: “A merry heart goes all the day, Your sad tires in a mile-a.” A cheerful companion makes the road feel shorter.\n\nNotice that many of these voices speak of cheer in hard times. In the gospel of John, Jesus says, “be of good cheer; I have overcome the world.” The Tirukkural advises, “When thou meetest with misfortune face it with thy best smile.” In the Analects, Confucius praises Hui, who lived in a mean narrow lane on a single bamboo dish of rice and yet “did not allow his joy to be affected by it.” And Marcus Aurelius, the Stoic, writes, “Be cheerful also, and seek not external help nor the tranquillity which others give.” His point is that cheer can be something we build from within instead of waiting for it to arrive.\n\nCheerfulness is also a gift to others. In Sahih Muslim, the Prophet Muhammad teaches, “Don't consider anything insignificant out of good things even if it is that you meet your brother with a cheerful countenance.” A smile costs us nothing, and it may be the best thing someone receives all day.\n\nAnd when cheerfulness does turn up unannounced, Schopenhauer says to let it in: “if cheerfulness knocks at our door, we should throw it wide open, for it never comes inopportunely.” We so often hesitate to let it in, as if it had come at the wrong moment.\n\nThe maxim does not ask you to feel cheerful on command, or to deny that something hurts. It asks for a lean towards good humour: a small decision, repeated, about how we meet what comes.\n\nTo try it today, choose one ordinary moment, such as the first conversation of the morning or a queue or a hard phone call, and meet it with a smile and one warm word. Then notice what it does for you as well as for the other person.",
    "moral_rank": 92.3,
-   "rank": 6,
+   "rank": 7,
    "in_the_42": true,
    "list": "the-42",
-   "list_position": 6,
+   "list_position": 7,
    "emerging_reason": null,
    "on_hold": false,
    "score": {
@@ -2522,10 +2946,10 @@
    "summary": "Words can heal or wound, and once spoken they cannot be taken back. A little restraint in speech spares others pain and spares us a good deal of trouble.",
    "story": "A word, once spoken, cannot be called back. It leaves the mouth in a second and can stay in someone's memory for years. That is why so many traditions treat speech as something to handle with care, a little like fire.\n\nThe Book of Proverbs says, “Whoso keepeth his mouth and his tongue keepeth his soul from troubles.” It also says, “Death and life are in the power of the tongue,” and, more bluntly, “he that refraineth his lips is wise.” The letter of James goes straight to the image of fire: “the tongue is a little member, and boasteth great things. Behold, how great a matter a little fire kindleth!”\n\nOther voices give the same advice as a choice between two good options. The Prophet Muhammad, in a hadith recorded in Sahih al-Bukhari, says, “anybody who believes in Allah and the Last Day should talk what is good or keep quiet.” That is where the maxim gets its shape: speak kindly, or keep silent. Epictetus puts it to his students in the Enchiridion: “Be mostly silent, or speak merely what is needful, and in few words.” The Instruction of Ptahhotep, from ancient Egypt, says, “Silence is more profitable unto thee than abundance of speech.”\n\nThe Buddha adds a reason that anyone who has argued will recognise: “Do not speak harshly to anybody; those who are spoken to will answer thee in the same way.” Harsh words invite more harsh words, and soon the speaker is on the receiving end.\n\nThere is also the advice of an old Dakota chief named Wabashaw, as Ohiyesa (Charles Eastman) records it in The Soul of the Indian: “Guard your tongue in youth,” he says, “and in age you may mature a thought that will be of service to your people!” Restraint, on this view, is not only about avoiding harm. It leaves room for a thought to ripen.\n\nNotice that silence in these sayings is never coldness. It is offered as the second-best choice when kindness is out of reach, and it is meant to protect other people and ourselves alike. Nobody is asking us to stop talking. They are asking us to weigh our words before they are out.\n\nThe practice is small and very old. Before you speak, especially when you are annoyed, or about to talk about someone who is not in the room, take one breath and ask two questions: is this kind, and is it needed? If the answer to both is no, let it go quiet.\n\nTry this today: pick one conversation, perhaps the one where you usually say too much, and leave a short pause before each answer. Notice what you did not say, and how much lighter it felt.",
    "moral_rank": 89.2,
-   "rank": 7,
+   "rank": 8,
    "in_the_42": true,
    "list": "the-42",
-   "list_position": 7,
+   "list_position": 8,
    "emerging_reason": null,
    "on_hold": false,
    "score": {
@@ -2939,394 +3363,6 @@
      "verification": "verified",
      "relation": "similar",
      "confidence": 0.8
-    }
-   ]
-  },
-  {
-   "id": "master-your-anger",
-   "maxim": "Be slow to anger; master yourself.",
-   "summary": "Anger arrives quickly and leaves damage behind it. Real strength, these voices agree, lies less in overpowering others than in holding the reins of our own temper.",
-   "story": "Picture the moment just before you say something you will regret. Your face is hot, the sentence is ready, and part of you is already enjoying it. Nearly every tradition has something to say about that moment, and they agree on one thing: whoever can wait there is stronger than whoever cannot.\n\nThe Book of Proverbs ranks self-control above force: “He that is slow to anger is better than the mighty; and he that ruleth his spirit than he that taketh a city.” The Prophet Muhammad, in Sahih al-Bukhari, says the same in different words: “The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.” And the Jain Uttaradhyayana Sutra, attributed to Mahavira, says, “Though a man should conquer thousands and thousands of valiant (foes), greater will be his victory if he conquers nobody but himself.”\n\nThe Buddha uses the picture of a chariot in the Dhammapada: “He who holds back rising anger like a rolling chariot, him I call a real driver; other people are but holding the reins.” Anger, in this picture, is a team of horses that runs whether we steer it or not.\n\nSeveral voices give practical steps. The letter of James says, “let every man be swift to hear, slow to speak, slow to wrath.” Ptahhotep, in ancient Egypt, warns, “The wrathful heart speaketh fiery words,” and advises, “control thyself.” The Qur'an speaks of those “who master their anger, and forgive others!” A Yoruba proverb says, “Anger does nobody good, / But patience is the father of kindness.” And Prince Shōtoku, in his Seventeen-Article Constitution, asks, “Let us cease from wrath, and refrain from angry looks.”\n\nNotice that none of these voices says anger is a sin to be ashamed of, or that we should never feel it. The word that keeps coming up is mastery: feeling the heat and still choosing what to do with it. Anger tells us that something matters. The skill is in answering it on purpose instead of in a rush.\n\nThat skill is learned the way any other is, by practice, and you do not need a crisis for it. Small annoyances will do.\n\nTry this: the next time you feel irritation rising, in a queue, in traffic or in an argument at home, say nothing for the length of one slow breath. Then decide what you want to do. Even if you decide to speak firmly, you will be doing it as the driver, not the horses.",
-   "moral_rank": 88.9,
-   "rank": 8,
-   "in_the_42": true,
-   "list": "the-42",
-   "list_position": 8,
-   "emerging_reason": null,
-   "on_hold": false,
-   "score": {
-    "Q": 6.74,
-    "K": 6.74,
-    "T": 4.6925,
-    "R": 4,
-    "E": 24.720053,
-    "traditions": 8
-   },
-   "traditions": [
-    {
-     "id": "ancient-egypt",
-     "name": "Ancient Egyptian wisdom literature",
-     "derives_from": []
-    },
-    {
-     "id": "buddhism",
-     "name": "Buddhism",
-     "derives_from": []
-    },
-    {
-     "id": "christianity",
-     "name": "Christianity",
-     "derives_from": [
-      "judaism"
-     ]
-    },
-    {
-     "id": "islam",
-     "name": "Islam",
-     "derives_from": [
-      "judaism",
-      "christianity"
-     ]
-    },
-    {
-     "id": "jainism",
-     "name": "Jainism",
-     "derives_from": []
-    },
-    {
-     "id": "japanese-thought",
-     "name": "Early Japanese thought (Shōtoku)",
-     "derives_from": [
-      "confucianism",
-      "buddhism"
-     ]
-    },
-    {
-     "id": "judaism",
-     "name": "Judaism",
-     "derives_from": []
-    },
-    {
-     "id": "yoruba",
-     "name": "Yoruba tradition",
-     "derives_from": []
-    }
-   ],
-   "quote_count": 9,
-   "verified_quote_count": 9,
-   "lean_modelled": false,
-   "lean_theorems": [],
-   "links": {
-    "page": "https://42maxims.com/maxims/master-your-anger/",
-    "formal": null,
-    "spec": "specs/master-your-anger.md",
-    "further_reading": []
-   },
-   "books": [
-    {
-     "title": "Dhammapada",
-     "author": "The Buddha",
-     "voice": "the-buddha",
-     "source_id": "dhammapada",
-     "where": "Chapter XVII, Anger (verses 221–234)",
-     "why": "A short chapter of verses on letting go of anger and holding it back like a charioteer holds a rolling chariot.",
-     "rel": "core",
-     "access": "free",
-     "url": "https://www.gutenberg.org/ebooks/2017",
-     "translation": "public-domain translation (F. Max Müller)"
-    },
-    {
-     "title": "Book of Proverbs",
-     "author": "Hebrew wisdom writers",
-     "voice": "hebrew-wisdom-writers",
-     "source_id": "proverbs",
-     "where": "Chapters 15–16",
-     "why": "From “a soft answer turneth away wrath” to “he that is slow to anger is better than the mighty”: practical wisdom on cooling a temper.",
-     "rel": "core",
-     "access": "free",
-     "url": "https://www.biblegateway.com/passage/?search=Proverbs+15-16&version=KJV",
-     "translation": "King James Version (public domain)"
-    }
-   ],
-   "quotes": [
-    {
-     "id": "q-1b728e385d",
-     "text": "He that is slow to anger is better than the mighty; and he that ruleth his spirit than he that taketh a city.",
-     "thinker": "Book of Proverbs",
-     "voice": {
-      "id": "hebrew-wisdom-writers",
-      "name": "Hebrew wisdom writers",
-      "url": "https://42maxims.com/voices/hebrew-wisdom-writers/"
-     },
-     "tradition": {
-      "id": "judaism",
-      "name": "Judaism"
-     },
-     "period": {
-      "id": "axial",
-      "label": "Ancient (before 200 BCE)"
-     },
-     "work": "Proverbs 16:32 (KJV)",
-     "source": {
-      "id": "proverbs",
-      "title": "Book of Proverbs",
-      "url": "https://42maxims.com/sources/proverbs/"
-     },
-     "source_url": "https://www.gutenberg.org/ebooks/10",
-     "translation": "King James Version (public domain)",
-     "licence": "public-domain",
-     "licence_note": "The translation (or original text) is in the public domain.",
-     "verification": "verified",
-     "relation": "expresses",
-     "confidence": 0.95
-    },
-    {
-     "id": "q-e3f99cc273",
-     "text": "Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:",
-     "thinker": "James",
-     "voice": {
-      "id": "james",
-      "name": "James",
-      "url": "https://42maxims.com/voices/james/"
-     },
-     "tradition": {
-      "id": "christianity",
-      "name": "Christianity"
-     },
-     "period": {
-      "id": "classical",
-      "label": "Classical (200 BCE – 600 CE)"
-     },
-     "work": "James 1:19 (KJV)",
-     "source": {
-      "id": "epistle-of-james",
-      "title": "Epistle of James",
-      "url": "https://42maxims.com/sources/epistle-of-james/"
-     },
-     "source_url": "https://www.gutenberg.org/ebooks/10",
-     "translation": "King James Version (public domain)",
-     "licence": "public-domain",
-     "licence_note": "The translation (or original text) is in the public domain.",
-     "verification": "verified",
-     "relation": "expresses",
-     "confidence": 0.85
-    },
-    {
-     "id": "q-7c56f48397",
-     "text": "He who holds back rising anger like a rolling chariot, him I call a real driver; other people are but holding the reins.",
-     "thinker": "The Buddha",
-     "voice": {
-      "id": "the-buddha",
-      "name": "The Buddha",
-      "url": "https://42maxims.com/voices/the-buddha/"
-     },
-     "tradition": {
-      "id": "buddhism",
-      "name": "Buddhism"
-     },
-     "period": {
-      "id": "axial",
-      "label": "Ancient (before 200 BCE)"
-     },
-     "work": "Dhammapada 222, tr. F. Max Müller",
-     "source": {
-      "id": "dhammapada",
-      "title": "Dhammapada",
-      "url": "https://42maxims.com/sources/dhammapada/"
-     },
-     "source_url": "https://www.gutenberg.org/ebooks/2017",
-     "translation": "public-domain translation (Müller)",
-     "licence": "public-domain",
-     "licence_note": "The translation (or original text) is in the public domain.",
-     "verification": "verified",
-     "relation": "expresses",
-     "confidence": 0.9
-    },
-    {
-     "id": "q-6f8a55f4d9",
-     "text": "The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.",
-     "thinker": "The Prophet Muhammad (narrated by Abu Huraira)",
-     "voice": {
-      "id": "muhammad",
-      "name": "The Prophet Muhammad",
-      "url": "https://42maxims.com/voices/muhammad/"
-     },
-     "tradition": {
-      "id": "islam",
-      "name": "Islam"
-     },
-     "period": {
-      "id": "medieval",
-      "label": "Medieval (600 – 1500)"
-     },
-     "work": "Sahih al-Bukhari 6114",
-     "source": {
-      "id": "sahih-al-bukhari",
-      "title": "Sahih al-Bukhari",
-      "url": "https://42maxims.com/sources/sahih-al-bukhari/"
-     },
-     "source_url": "https://sunnah.com/bukhari:6114",
-     "translation": "Muhsin Khan translation, as given on sunnah.com",
-     "licence": "unstated",
-     "licence_note": "No licence is stated in the source data (original-language text, or a published translation). Treat it as a short quotation and keep the credit.",
-     "verification": "verified",
-     "relation": "expresses",
-     "confidence": 0.95
-    },
-    {
-     "id": "q-82c5dbdc81",
-     "text": "Who give alms, alike in prosperity and in success, and who master their anger, and forgive others! God loveth the doers of good.",
-     "thinker": "The Qur'an",
-     "voice": {
-      "id": "quran",
-      "name": "The Qur'an",
-      "url": "https://42maxims.com/voices/quran/"
-     },
-     "tradition": {
-      "id": "islam",
-      "name": "Islam"
-     },
-     "period": {
-      "id": "medieval",
-      "label": "Medieval (600 – 1500)"
-     },
-     "work": "Qur'an 3:134 (Sura Al 'Imran), tr. J. M. Rodwell",
-     "source": {
-      "id": "quran",
-      "title": "The Qur'an",
-      "url": "https://42maxims.com/sources/quran/"
-     },
-     "source_url": "https://www.gutenberg.org/ebooks/2800",
-     "translation": "public-domain translation (J. M. Rodwell)",
-     "licence": "public-domain",
-     "licence_note": "The translation (or original text) is in the public domain.",
-     "verification": "verified",
-     "relation": "expresses",
-     "confidence": 0.85
-    },
-    {
-     "id": "q-ae17b56046",
-     "text": "Be not silent, but beware of interruption and of answering words with heat. Put it far from thee; control thyself. The wrathful heart speaketh fiery words; it darteth out at the man of peace that approacheth, stopping his path.",
-     "thinker": "Ptahhotep",
-     "voice": {
-      "id": "ptahhotep",
-      "name": "Ptahhotep",
-      "url": "https://42maxims.com/voices/ptahhotep/"
-     },
-     "tradition": {
-      "id": "ancient-egypt",
-      "name": "Ancient Egyptian wisdom literature"
-     },
-     "period": {
-      "id": "axial",
-      "label": "Ancient (before 200 BCE)"
-     },
-     "work": "The Instruction of Ptah-hotep, §25, tr. Battiscombe G. Gunn (1906)",
-     "source": {
-      "id": "instruction-of-ptahhotep",
-      "title": "The Instruction of Ptahhotep",
-      "url": "https://42maxims.com/sources/instruction-of-ptahhotep/"
-     },
-     "source_url": "https://www.gutenberg.org/ebooks/30508",
-     "translation": "public-domain translation (Battiscombe G. Gunn)",
-     "licence": "public-domain",
-     "licence_note": "The translation (or original text) is in the public domain.",
-     "verification": "verified",
-     "relation": "similar",
-     "confidence": 0.8
-    },
-    {
-     "id": "q-2316ef8a1a",
-     "text": "Though a man should conquer thousands and thousands of valiant (foes), greater will be his victory if he conquers nobody but himself.",
-     "thinker": "Mahavira (Uttaradhyayana Sutra)",
-     "voice": {
-      "id": "mahavira",
-      "name": "Mahavira",
-      "url": "https://42maxims.com/voices/mahavira/"
-     },
-     "tradition": {
-      "id": "jainism",
-      "name": "Jainism"
-     },
-     "period": {
-      "id": "axial",
-      "label": "Ancient (before 200 BCE)"
-     },
-     "work": "Uttaradhyayana Sutra IX.34, tr. Hermann Jacobi (Sacred Books of the East 45, 1895). Self-conquest in general rather than anger alone.",
-     "source": {
-      "id": "uttaradhyayana-sutra",
-      "title": "Uttaradhyayana Sutra",
-      "url": "https://42maxims.com/sources/uttaradhyayana-sutra/"
-     },
-     "source_url": "https://archive.sacred-texts.com/jai/sbe45/sbe4511.htm",
-     "translation": "public-domain translation (Hermann Jacobi)",
-     "licence": "public-domain",
-     "licence_note": "The translation (or original text) is in the public domain.",
-     "verification": "verified",
-     "relation": "similar",
-     "confidence": 0.75
-    },
-    {
-     "id": "q-52ad51dd00",
-     "text": "Anger does nobody good, / But patience is the father of kindness. / Anger draws arrows from the quiver, / But good words draw kola-nuts from the bag.",
-     "thinker": "Yoruba proverb",
-     "voice": {
-      "id": "yoruba-proverbs",
-      "name": "Yoruba proverbs",
-      "url": "https://42maxims.com/voices/yoruba-proverbs/"
-     },
-     "tradition": {
-      "id": "yoruba",
-      "name": "Yoruba tradition"
-     },
-     "period": {
-      "id": "modern",
-      "label": "Modern (1800 – 1950)"
-     },
-     "work": "Yoruba aphorism 5 (couplet sayings), as recorded and translated by A. B. Ellis, The Yoruba-Speaking Peoples of the Slave Coast of West Africa (1894), ch. XIII; line breaks shown as /. The saying is older than its 1894 recording.",
-     "source": {
-      "id": "yoruba-speaking-peoples",
-      "title": "The Yoruba-Speaking Peoples of the Slave Coast of West Africa",
-      "url": "https://42maxims.com/sources/yoruba-speaking-peoples/"
-     },
-     "source_url": "https://archive.sacred-texts.com/afr/yor/yor11.htm",
-     "translation": "public-domain translation (A. B. Ellis)",
-     "licence": "public-domain",
-     "licence_note": "The translation (or original text) is in the public domain.",
-     "verification": "verified",
-     "relation": "similar",
-     "confidence": 0.8
-    },
-    {
-     "id": "q-a7c8ffbcee",
-     "text": "Let us cease from wrath, and refrain from angry looks. Nor let us be resentful when others differ from us. For all men have hearts, and each heart has its own leanings.",
-     "thinker": "Prince Shōtoku",
-     "voice": {
-      "id": "prince-shotoku",
-      "name": "Prince Shōtoku",
-      "url": "https://42maxims.com/voices/prince-shotoku/"
-     },
-     "tradition": {
-      "id": "japanese-thought",
-      "name": "Early Japanese thought (Shōtoku)"
-     },
-     "period": {
-      "id": "medieval",
-      "label": "Medieval (600 – 1500)"
-     },
-     "work": "Seventeen-Article Constitution (604), art. X, in Nihongi, Book XXII, tr. W. G. Aston (1896)",
-     "source": {
-      "id": "seventeen-article-constitution",
-      "title": "Seventeen-Article Constitution",
-      "url": "https://42maxims.com/sources/seventeen-article-constitution/"
-     },
-     "source_url": "https://en.wikisource.org/wiki/Nihongi/Book_XXII",
-     "translation": "public-domain translation (W. G. Aston)",
-     "licence": "public-domain",
-     "licence_note": "The translation (or original text) is in the public domain.",
-     "verification": "verified",
-     "relation": "similar",
-     "confidence": 0.85
     }
    ]
   },

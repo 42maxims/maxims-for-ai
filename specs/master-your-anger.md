@@ -1,6 +1,6 @@
 # Be slow to anger; master yourself.
 
-`master-your-anger` · Moral Rank 88.9 · **In The 42** (#8) · 8 traditions · [maxim page](https://42maxims.com/maxims/master-your-anger/) · [evidence](../data/maxims/master-your-anger.md) · [spec JSON](master-your-anger.json)
+`master-your-anger` · Moral Rank 95.6 · **In The 42** (#3) · 9 traditions · [maxim page](https://42maxims.com/maxims/master-your-anger/) · [evidence](../data/maxims/master-your-anger.md) · [spec JSON](master-your-anger.json)
 
 **Applicability:** Direct
 

@@ -6,12 +6,12 @@ One spec per maxim, in rank order. Each `.json` file is hand-written and validat
 |---:|---|:-:|---|:-:|---:|
 | 1 | [Treat others as you would wish to be treated.](golden-rule.md) | yes | direct | yes | 2 |
 | 2 | [Meet hatred with love and evil with good.](overcome-hatred-with-love.md) | yes | direct | yes | 2 |
-| 3 | [Give freely; generosity enriches the giver.](generosity.md) | yes | partial |  | 2 |
-| 4 | [Forgive, and keep forgiving.](forgiveness.md) | yes | direct | yes | 2 |
-| 5 | [Tell the truth, or at least don't lie.](tell-the-truth.md) | yes | direct | yes | 3 |
-| 6 | [Keep a cheerful heart.](cheerfulness.md) | yes | partial |  | 2 |
-| 7 | [Speak kindly, or keep silent.](guard-your-tongue.md) | yes | direct | yes | 2 |
-| 8 | [Be slow to anger; master yourself.](master-your-anger.md) | yes | direct |  | 2 |
+| 3 | [Be slow to anger; master yourself.](master-your-anger.md) | yes | direct |  | 2 |
+| 4 | [Give freely; generosity enriches the giver.](generosity.md) | yes | partial |  | 2 |
+| 5 | [Forgive, and keep forgiving.](forgiveness.md) | yes | direct | yes | 2 |
+| 6 | [Tell the truth, or at least don't lie.](tell-the-truth.md) | yes | direct | yes | 3 |
+| 7 | [Keep a cheerful heart.](cheerfulness.md) | yes | partial |  | 2 |
+| 8 | [Speak kindly, or keep silent.](guard-your-tongue.md) | yes | direct | yes | 2 |
 | 9 | [Let your actions match your words.](actions-over-words.md) | yes | direct |  | 2 |
 | 10 | [Be merciful to every living being.](be-merciful.md) | yes | direct |  | 2 |
 | 11 | [Do what is right, even when you are afraid.](courage.md) | yes | direct |  | 2 |

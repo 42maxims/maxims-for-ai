@@ -1,6 +1,6 @@
 # Keep a cheerful heart.
 
-`cheerfulness` · Moral Rank 92.3 · **In The 42** (#6) · 8 traditions · [maxim page](https://42maxims.com/maxims/cheerfulness/) · [evidence](../data/maxims/cheerfulness.md) · [spec JSON](cheerfulness.json)
+`cheerfulness` · Moral Rank 92.3 · **In The 42** (#7) · 8 traditions · [maxim page](https://42maxims.com/maxims/cheerfulness/) · [evidence](../data/maxims/cheerfulness.md) · [spec JSON](cheerfulness.json)
 
 **Applicability:** Partial (applies with adaptation)
 
