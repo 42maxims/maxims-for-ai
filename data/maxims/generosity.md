@@ -1,7 +1,7 @@
 # Give freely; generosity enriches the giver.
 
 - **ID:** `generosity`
-- **Moral Rank:** 94.6 (overall rank 3; #3 in The 42)
+- **Moral Rank:** 94.6 (overall rank 4; #4 in The 42)
 - **Traditions (8):** Ancient Egyptian wisdom literature, Buddhism, Christianity, Dakota (Sioux) tradition, Enlightenment thought, Islam, Judaism, Taoism
 - **Quotes:** 8 (8 verified)
 - **Page:** https://42maxims.com/maxims/generosity/

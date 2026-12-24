@@ -1,6 +1,6 @@
 # Forgive, and keep forgiving.
 
-`forgiveness` · Moral Rank 94.6 · **In The 42** (#4) · 8 traditions · [maxim page](https://42maxims.com/maxims/forgiveness/) · [evidence](../data/maxims/forgiveness.md) · [spec JSON](forgiveness.json)
+`forgiveness` · Moral Rank 94.6 · **In The 42** (#5) · 8 traditions · [maxim page](https://42maxims.com/maxims/forgiveness/) · [evidence](../data/maxims/forgiveness.md) · [spec JSON](forgiveness.json)
 
 **Applicability:** Direct
 
