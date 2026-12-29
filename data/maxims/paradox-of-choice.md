@@ -1,7 +1,7 @@
 # More choice does not always mean more happiness.
 
 - **ID:** `paradox-of-choice`
-- **Moral Rank:** 35.1 (overall rank 57; Emerging #15: ranked just below the top 42)
+- **Moral Rank:** 35.1 (overall rank 58; Emerging #16: ranked just below the top 42)
 - **Traditions (3):** Judaism, Modern psychology & self-help, Taoism
 - **Quotes:** 3 (3 verified)
 - **Page:** https://42maxims.com/maxims/paradox-of-choice/
