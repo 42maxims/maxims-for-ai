@@ -41,24 +41,25 @@ One spec per maxim, in rank order. Each `.json` file is hand-written and validat
 | 35 | [Seek peace, and pursue it.](be-a-peacemaker.md) | yes | direct |  | 2 |
 | 36 | [Craving is the root of suffering.](desire-is-the-root-of-suffering.md) | yes | limited |  | 2 |
 | 37 | [Keep your promises; let your yes mean yes.](keep-your-word.md) | yes | direct | yes | 2 |
-| 38 | [Seek the middle way; avoid extremes.](moderation.md) | yes | direct |  | 2 |
-| 39 | [Listen more than you speak.](listen-first.md) | yes | direct |  | 2 |
-| 40 | [Find meaning in the struggle itself.](embrace-the-struggle.md) | yes | partial |  | 2 |
-| 41 | [Keep learning, all your life.](keep-learning.md) | yes | direct |  | 2 |
-| 42 | [Great things begin with small steps.](small-beginnings.md) | yes | partial |  | 2 |
-| 43 | [Do what is just, even when it costs you.](justice.md) |  | direct | yes | 2 |
-| 44 | [There is a time for everything; give your days a rhythm.](a-time-for-everything.md) |  | partial |  | 2 |
-| 45 | [Don't live in debt.](avoid-debt.md) |  | partial |  | 2 |
-| 46 | [Ability grows with effort; measure yourself against who you were yesterday.](growth-mindset.md) |  | partial |  | 2 |
-| 47 | [Be kind to animals.](be-kind-to-animals.md) |  | direct |  | 2 |
-| 48 | [Know yourself.](know-yourself.md) |  | partial |  | 2 |
-| 49 | [Mind your own business.](mind-your-own-business.md) |  | direct |  | 2 |
-| 50 | [Rise to your work.](rise-to-your-work.md) |  | partial |  | 2 |
-| 51 | [Life contains suffering; begin by accepting it.](life-is-suffering.md) |  | limited |  | 2 |
-| 52 | [Treat yourself like someone you are responsible for helping.](take-care-of-yourself.md) |  | partial |  | 2 |
-| 53 | [Give full measure: deal honestly in trade.](deal-honestly-in-trade.md) |  | direct |  | 2 |
-| 54 | [Keep it simple.](keep-it-simple.md) |  | direct |  | 2 |
-| 55 | [People rise to their level of incompetence.](peter-principle.md) |  | limited |  | 2 |
-| 56 | [A few causes drive most results (the 80/20 rule).](vital-few.md) |  | limited |  | 2 |
-| 57 | [More choice does not always mean more happiness.](paradox-of-choice.md) |  | limited |  | 2 |
-| 58 | [Advantage tends to compound: those who have, get more.](matthew-effect.md) |  | limited |  | 2 |
+| 38 | [Trust the timing: what is for you will not pass you by.](trust-the-timing.md) | yes | partial |  | 2 |
+| 39 | [Seek the middle way; avoid extremes.](moderation.md) | yes | direct |  | 2 |
+| 40 | [Listen more than you speak.](listen-first.md) | yes | direct |  | 2 |
+| 41 | [Find meaning in the struggle itself.](embrace-the-struggle.md) | yes | partial |  | 2 |
+| 42 | [Keep learning, all your life.](keep-learning.md) | yes | direct |  | 2 |
+| 43 | [Great things begin with small steps.](small-beginnings.md) |  | partial |  | 2 |
+| 44 | [Do what is just, even when it costs you.](justice.md) |  | direct | yes | 2 |
+| 45 | [There is a time for everything; give your days a rhythm.](a-time-for-everything.md) |  | partial |  | 2 |
+| 46 | [Don't live in debt.](avoid-debt.md) |  | partial |  | 2 |
+| 47 | [Ability grows with effort; measure yourself against who you were yesterday.](growth-mindset.md) |  | partial |  | 2 |
+| 48 | [Be kind to animals.](be-kind-to-animals.md) |  | direct |  | 2 |
+| 49 | [Know yourself.](know-yourself.md) |  | partial |  | 2 |
+| 50 | [Mind your own business.](mind-your-own-business.md) |  | direct |  | 2 |
+| 51 | [Rise to your work.](rise-to-your-work.md) |  | partial |  | 2 |
+| 52 | [Life contains suffering; begin by accepting it.](life-is-suffering.md) |  | limited |  | 2 |
+| 53 | [Treat yourself like someone you are responsible for helping.](take-care-of-yourself.md) |  | partial |  | 2 |
+| 54 | [Give full measure: deal honestly in trade.](deal-honestly-in-trade.md) |  | direct |  | 2 |
+| 55 | [Keep it simple.](keep-it-simple.md) |  | direct |  | 2 |
+| 56 | [People rise to their level of incompetence.](peter-principle.md) |  | limited |  | 2 |
+| 57 | [A few causes drive most results (the 80/20 rule).](vital-few.md) |  | limited |  | 2 |
+| 58 | [More choice does not always mean more happiness.](paradox-of-choice.md) |  | limited |  | 2 |
+| 59 | [Advantage tends to compound: those who have, get more.](matthew-effect.md) |  | limited |  | 2 |

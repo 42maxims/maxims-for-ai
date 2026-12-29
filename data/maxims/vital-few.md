@@ -1,7 +1,7 @@
 # A few causes drive most results (the 80/20 rule).
 
 - **ID:** `vital-few`
-- **Moral Rank:** 35.6 (overall rank 56; Emerging #14: ranked just below the top 42)
+- **Moral Rank:** 35.6 (overall rank 57; Emerging #15: ranked just below the top 42)
 - **Traditions (4):** Christianity, Computer science, Management & engineering, Stoicism
 - **Quotes:** 4 (4 verified)
 - **Page:** https://42maxims.com/maxims/vital-few/

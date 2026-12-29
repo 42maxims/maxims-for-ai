@@ -12,7 +12,7 @@ The website stays for people. This repository is the version for machines and th
 |---|---|---|
 | **1. Evidence** | Human wisdom: every maxim with its summary, story, traditions and quotes, each quote with full attribution, source URL, translation, licence and verification status. | [data/](data/) |
 | **2. Formalisation** | The ranking method and Lean 4 proofs: properties of Moral Rank, and a small logical model of ten person-to-person maxims (what follows from the golden rule, where unconditioned maxims conflict, which readings are consistent). | [lean/](lean/) (points to the site repo) |
-| **3. Application** | An AI behaviour spec for each of the 58 maxims (principle, interpretation, good and bad examples, conflicts and how to resolve them, Lean references) and the evaluation scenarios collected as a benchmark. | [specs/](specs/), [evals/](evals/) |
+| **3. Application** | An AI behaviour spec for each of the 59 maxims (principle, interpretation, good and bad examples, conflicts and how to resolve them, Lean references) and the evaluation scenarios collected as a benchmark. | [specs/](specs/), [evals/](evals/) |
 
 ## What is in the box
 
@@ -39,7 +39,7 @@ scripts/
   check.py             validation run by CI
 ```
 
-Current counts: 58 maxims (42 in The 42, 16 Emerging), 391 quotes, 58 specs, 117 evaluation scenarios, 41 Lean theorems. [data/export.json](data/export.json) always has the live numbers.
+Current counts: 59 maxims (42 in The 42, 17 Emerging), 398 quotes, 59 specs, 119 evaluation scenarios, 41 Lean theorems. [data/export.json](data/export.json) always has the live numbers.
 
 ## Using the data
 

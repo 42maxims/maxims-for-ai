@@ -1,7 +1,7 @@
 # There is a time for everything; give your days a rhythm.
 
 - **ID:** `a-time-for-everything`
-- **Moral Rank:** 53.3 (overall rank 44; Emerging #2: ranked just below the top 42)
+- **Moral Rank:** 53.3 (overall rank 45; Emerging #3: ranked just below the top 42)
 - **Traditions (4):** Buddhism, Enlightenment thought, Judaism, Stoicism
 - **Quotes:** 5 (5 verified)
 - **Page:** https://42maxims.com/maxims/a-time-for-everything/
